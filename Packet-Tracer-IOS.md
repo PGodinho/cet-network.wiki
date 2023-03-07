@@ -282,7 +282,3 @@ Router(config)#exit
 ## [Address Resolution Protocol](https://en.wikipedia.org/wiki/Address_Resolution_Protocol)
 
 TESTE IOS code
-
-```ios
-!version 15.1no service timestamps log datetime msecno service timestamps debug datetime msecservice password-encryption!hostname RT-VodaXone!!!enable secret 5 11mERr$M.zlMe3WU04pcsWmJfsTB0!!!!!!ip cefno ipv6 cef!!!!license udi pid CISCO1941/K9 sn FTX1524PGFW-!!!!!!!!!!!spanning-tree mode pvst!!!!!!interfaceGigabitEthernet0/0 ip address192.168.1.254255.255.255.0 duplexauto speedauto!interfaceGigabitEthernet0/1 ip address1.1.1.254255.255.255.0 duplexauto speedauto!interface Vlan1 no ip address shutdown!router rip version 2 network1.0.0.0 network192.168.1.0!ip classless!ip flow-export version 9!!!no cdp run!banner motd #----RT-VodaXone----ACESSO RESTRITO----#!!!!line con 0 history size 0 password 7 082243401A160916 logging synchronous!line aux 0!line vty 0 4 exec-timeout 120 0 password 7 08354942071C11 logging synchronous login history size 3line vty 5 15 exec-timeout 120 0 password 7 08354942071C11 logging synchronous login history size 3!!!end
-```
