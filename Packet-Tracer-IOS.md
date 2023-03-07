@@ -155,7 +155,9 @@ Router#show startup-config
 
 Router#copy running-config startup-config
 
-## VLAN
+## [VLAN](https://pt.wikipedia.org/wiki/Virtual_LAN)
+
+### [Configuring VLAN&#39;s](Configuring VLANs)
 
 Switch>enable
 
@@ -191,7 +193,7 @@ Switch(config-if)#switchport mode trunk allow vlan 10
 
 Switch(config-if)#switchport mode trunk allow vlan add 20
 
-## VOIP
+## [VOIP](https://pt.wikipedia.org/wiki/Voz_sobre_IP)
 
 Router
 
