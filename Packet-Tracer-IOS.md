@@ -78,12 +78,10 @@ Router(config-it)#no shutdown
 
 ## RIP
 
-```
 Router(config)#router rip
 Router(config)#version 2
 Router(config)#network 192.168.1.0 #rede 1 // no network --> erase
 Router(config)#network 145.23.23.0 #rede 2
-```
 
 ---
 
