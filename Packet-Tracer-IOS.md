@@ -14,7 +14,9 @@ Router(config)#
 
 Router(config)#hostname _nameDoHost_
 
-### [Mensagem](https://networklessons.com/cisco/ccie-routing-switching/how-to-configure-cisco-ios-banners)
+### [Banner](https://networklessons.com/cisco/ccie-routing-switching/how-to-configure-cisco-ios-banners)
+
+#### Mensagem
 
 Router(config)#banner motd #mensagem# [ex: Acesso reservado a utilizadores autorizados]
 
