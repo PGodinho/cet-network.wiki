@@ -159,7 +159,7 @@ Router#copy running-config startup-config
 
 ## [VLAN](https://pt.wikipedia.org/wiki/Virtual_LAN)
 
-### [Configuring VLAN&#39;s](Configuring VLANs)
+### [Cofigurar VLAN&#39;s](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html)
 
 Switch>enable
 
