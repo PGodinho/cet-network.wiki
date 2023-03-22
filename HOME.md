@@ -1,4 +1,4 @@
-# This is a Test
+# CET - NETWORK
 
 Welcome to the cet-network wiki!
 
