@@ -108,13 +108,21 @@ Router(config)#service password-encryption
 
 ## PORT/IF/CONFIG
 
+```shell
 Configurar portas
+```
 
+```shell
 Router#configure terminal
+```
 
+```shell
 Router(config)#
+```
 
-Router(config)#interface _g0/0_
+```shell
+Router(config)#interface g0/0
+```
 
 Router(config-if)#
 
