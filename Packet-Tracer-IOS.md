@@ -16,7 +16,13 @@ Acesso administrativo
 
 ```shell
 reload (startup-config)
+```
+
+```shell
 Router#configure terminal
+```
+
+```shell
 Router(config)#
 ```
 
