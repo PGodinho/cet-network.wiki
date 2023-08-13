@@ -38,41 +38,71 @@ Router(config)#hostname nameDoHost
 
 #### Mensagem
 
+```shell
 Router(config)#banner motd #mensagem# [ex: Acesso reservado a utilizadores autorizados]
+```
 
+```shell
 Router(config)#interface FastEthernet0/1
+```
 
+```shell
 Router(config-if)#description #####
+```
 
+```shell
 Router#show interfaces
+```
 
 ### Segurança
 
 #### Administrador
 
-Router(config)#enable secret _Passw0rd._
+```shell
+Router(config)#enable secret Passw0rd.
+```
 
+```shell
 Router(config)#exit
+```
 
 #### Consola
 
+```shell
 Router#configure terminal
+```
 
+```shell
 Router(config)#
+```
 
+```shell
 Router(config)#line console 0
+```
 
+```shell
 Router(config-line)#password password (consola)
+```
 
+```shell
 Router(config-line)#logging synchronous
+```
 
+```shell
 Router(config-line)#history size 0
+```
 
+```shell
 Router(config-line)#exit
+```
 
+```shell
 Router(config)#
+```
 
+```shell
 Router(config)#service password-encryption
+```
 
 ---
 
