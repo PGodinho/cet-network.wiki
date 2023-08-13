@@ -14,4 +14,4 @@ NETWORK INTERFACE CARD
 
 FIREWALL
 
-## [CISCO IOS](.\wiki\Packet-Tracer-IOS.md)
+## [CISCO IOS](\Packet-Tracer-IOS.md)
