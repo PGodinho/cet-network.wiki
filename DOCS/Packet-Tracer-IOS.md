@@ -108,9 +108,7 @@ Router(config)#service password-encryption
 
 ## PORT/IF/CONFIG
 
-```shell
-Configurar portas
-```
+Configuração de Portas
 
 ```shell
 Router#configure terminal
@@ -124,23 +122,37 @@ Router(config)#
 Router(config)#interface g0/0
 ```
 
+```shell
 Router(config-if)#
+```
 
-Router(config-if)#ip address _192.168.1.254 255.255.255.0_ 	#-->Depende da arquitetura de rede
+```shell
+Router(config-if)#ip address 192.168.1.254 255.255.255.0 	#-->Depende da arquitetura de rede
+```
 
+```shell
 Router(config-if)#no shutdown
+```
 
+```shell
 Router(config-if)# exit
+```
 
---
+```shell
+Router(config)#interface g0/1
+```
 
-Router(config)#interface _g0/1_
-
+```shell
 Router(config-it)#
+```
 
-Router(config-it)#ip address _10.10.10.254 255.255.255.0_ 	#-->Depende da arquitetura de rede
+```shell
+Router(config-it)#ip address 10.10.10.254 255.255.255.0 	#-->Depende da arquitetura de rede
+```
 
+```shell
 Router(config-it)#no shutdown
+```
 
 ---
 
@@ -152,73 +164,133 @@ RIP2, é uma evolução do RIP, e destina-se a expandir a quantidade de informa�
 
 ---
 
+```shell
 Router(config)#router rip
+```
 
+```shell
 Router(config)#version 2
+```
 
+```shell
 Router(config)#network 192.168.1.0 #rede 1 // no network --> erase
+```
 
+```shell
 Router(config)#network 145.23.23.0 #rede 2
+```
 
 ---
 
 ## Telnet Config
 
+```shell
 Router->enable
+```
 
+```shell
 Router->configure terminal
+```
 
+```shell
 Router(config)#line vty 0 15 #abre 16 ligações
+```
 
+```shell
 Router(config)#line vty
+```
 
-Router(config-line)#password _telnet_
+```shell
+Router(config-line)#password telnet
+```
 
+```shell
 Router(config-line)#logging synchronous
+```
 
+```shell
 Router(config-line)#history size 15
+```
 
+```shell
 Router(config-line)#exec-timeout 120 #segundos
+```
 
+```shell
 Router(config-line)#exit
+```
 
 ---
 
 ## SSH Config
 
+```shell
 Router>
+```
 
+```shell
 Router>enable
+```
 
+```shell
 Router#configure terminal
+```
 
+```shell
 Router(config)#hostname RT-FSociety
+```
 
+```shell
 Router(config)#ip domain-name fsociety.net
+```
 
+```shell
 Router(config)#crypto key generate rsa
+```
 
+```shell
 Router(config)#ip ssh time-out 60 (segundos)
+```
 
+```shell
 Router(config)#ip ssh authentication-retries 2
+```
 
-Router(config)#username *admi*n privilege 15 secret _cisco_
+```shell
+Router(config)#username admin privilege 15 secret cisco
+```
 
+```shell
 Router(config)#line vty 0 15
+```
 
+```shell
 Router(config-line)#login local
+```
 
+```shell
 Router(config-line)#transport input ssh
+```
 
-Router(config-line)#exit
+```shell
+Router(config-line)#exitshell
+```
 
+```shell
 Router(config)#exit
+```
 
+```shell
 Router#copy running-config startup-config
+```
 
+```shell
 Router#show running-config
+```
 
+```shell
 Router#exit
+```
 
 ---
 
