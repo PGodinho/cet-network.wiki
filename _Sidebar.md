@@ -1,12 +1,14 @@
 # Side Bar
 
-## LINUX
+## [NixOS.WIKI](https://nixos.wiki/)
 
-### Network-Manager
+## [LINUX.ORG](https://www.linux.org/)
+
+### [Network-Manager](https://networkmanager.dev/)
 
 #### NetworkD
 
-#### Netplan
+#### [Netplan.io](https://netplan.io/)
 
 ### APACHE
 
