@@ -6,23 +6,27 @@
 
 ## [Router Network](https://router-network.com/)
 
+```shell
 Router>enable
+```
 
 ## ADMIN Accesss
 
 Acesso administrativo
 
+```shell
 reload (startup-config)
-
 Router#configure terminal
-
 Router(config)#
+```
 
 ### NAME
 
 Nome
 
-Router(config)#hostname _nameDoHost_
+```shell
+Router(config)#hostname nameDoHost
+```
 
 ### [Banner](https://networklessons.com/cisco/ccie-routing-switching/how-to-configure-cisco-ios-banners)
 
