@@ -6,25 +6,17 @@
 
 ## [Router Network](https://router-network.com/)
 
-Router>`enable`
+`Router>enable`
 
 ## ADMIN Accesss
 
 Acesso administrativo
 
-Router>`reload startup-config`
+`Router>reload startup-config`
 
-```shell
-Router>reload (startup-config)
-```
+`Router#configure terminal`
 
-```shell
-Router#configure terminal
-```
-
-```shell
-Router(config)#
-```
+`Router(config)#`
 
 ### NAME
 
