@@ -296,51 +296,93 @@ Router#exit
 
 ## Save Settings
 
+```Shell
 Router#
+```
 
+```shell
 Router#show running-config
+```
 
+```Shell
 Router#show startup-config
+```
 
+```Shell
 Router#copy running-config startup-config
+```
 
 ## [VLAN](https://pt.wikipedia.org/wiki/Virtual_LAN)
 
-### [Cofigurar VLAN&#39;s](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html)
+### [Cofigurar VLANs](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html)
 
+```shell
 Switch>enable
+```
 
+```shell
 Switch>configure terminal
+```
 
+```shell
 Switch(config)#interface vlan 1
+```
 
+```shell
 Switch(config)#ip address 192.168.1.100 255.255.255.0
+```
 
+```shell
 Switch(config)#no shutdown
+```
 
+```shell
 Switch(config)#ip default-gateway ##.##.##.##
+```
 
+```shell
 Switch(config)#show vlan
+```
 
+```shell
 Switch#configure terminal
+```
 
+```shell
 Switch(config)#interface f0/1
+```
 
+```shell
 Switch(config-if)#switchport mode access
+```
 
+```shell
 Switch(config-if)#switchport access vlan 10
+```
 
+```shell
 Switch(config-if)#exit
+```
 
+```shell
 Switch(config)#interface range f0/11-14
+```
 
+```shell
 Switch(config-if-range)#switchport mode access
+```
 
+```shell
 Switch(config-if-range)#switchport access vlan 20
+```
 
+```shell
 Switch(config-if)#switchport mode trunk allow vlan 10
+```
 
+```shell
 Switch(config-if)#switchport mode trunk allow vlan add 20
+```
 
 ## [VOIP](https://pt.wikipedia.org/wiki/Voz_sobre_IP)
 
@@ -450,7 +492,7 @@ Router#show clock
 
 Router#show detail
 
-# [Set Clock Rate on Router&#39;s Serial Interface](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/command/ir-cr-book/ir-c2.html)
+# [Set Clock Rate on Router Serial Interface](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/command/ir-cr-book/ir-c2.html)
 
 ## DTE (Data Terminating Equipment)
 
