@@ -182,7 +182,7 @@ Router(config)#network 145.23.23.0 #rede 2
 
 ---
 
-## Telnet Config
+## [Telnet](https://en.wikipedia.org/wiki/Telnet)
 
 ```shell
 Router->enable
