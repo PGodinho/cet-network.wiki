@@ -6,17 +6,25 @@
 
 ## [Router Network](https://router-network.com/)
 
-`Router>enable`
+```Shell
+Router>enable
+```
 
 ## ADMIN Accesss
 
 Acesso administrativo
 
-`Router>reload startup-config`
+```shell
+Router>reload startup-config
+```
 
-`Router#configure terminal`
+```shell
+Router#configure terminal
+```
 
-`Router(config)#`
+```shell
+Router(config)#
+```
 
 ### NAME
 
@@ -150,9 +158,11 @@ Router(config-it)#no shutdown
 
 ## [RIP](https://en.wikipedia.org/wiki/Routing_Information_Protocol) ( *Routing Information Protocol* )
 
-projetado para redes com tamanho moderado, que utilizam uma tecnologia razoavelmente homogénea
+Projetado para redes com tamanho moderado, que utilizam uma tecnologia razoavelmente homogénea
 
 RIP2, é uma evolução do RIP, e destina-se a expandir a quantidade de informação útil carregada nos pacotes e também adicionar uma medida de segurança
+
+### [How to configure RIP on a Cisco router](https://networklessons.com/rip/how-to-configure-rip-on-a-cisco-router)
 
 ---
 
@@ -171,8 +181,6 @@ Router(config)#network 192.168.1.0 #rede 1 // no network --> erase
 ```shell
 Router(config)#network 145.23.23.0 #rede 2
 ```
-
----
 
 ## [Telnet](https://en.wikipedia.org/wiki/Telnet)
 
@@ -284,8 +292,6 @@ Router#show running-config
 Router#exit
 ```
 
----
-
 ## Save Settings
 
 ```Shell
@@ -302,6 +308,14 @@ Router#show startup-config
 
 ```Shell
 Router#copy running-config startup-config
+```
+
+```shell
+Router>end
+```
+
+```shell
+Router>write
 ```
 
 ## [VLAN](https://pt.wikipedia.org/wiki/Virtual_LAN)
@@ -380,33 +394,61 @@ Switch(config-if)#switchport mode trunk allow vlan add 20
 
 ### [Packet Tracer 8.1.1 tutorial - IP telephony basic configuration](https://www.packettracernetwork.com/tutorials/voipconfiguration.html)
 
+```shell
 Router
+```
 
+```shell
 Router>
+```
 
+```shell
 Router>enable
+```
 
+```shell
 Router#configure terminal
+```
 
+```shell
 Router(config)#ip dhcp pool VOICE
+```
 
+```shell
 Router(dhcp-config)#option 150 ip 10.10.10.254 #atribuir som/voz
+```
 
+```shell
 Router(dhcp-config)#exit
+```
 
+```shell
 Router(config)#
+```
 
+```shell
 Router(config)#telephony-service
+```
 
+```shell
 Router(config-telephony)#max-dn 3 #n.º de telefones
+```
 
+```shell
 Router(config-telephony)#max-ephones 3 #Qtd de telefones fisicos
+```
 
+```shell
 Router(config-telephony)#ip source-address 10.10.10.254 port 2000
+```
 
+```shell
 Router(config-telephony)#auto assign 1 to 3
+```
 
+```shell
 Router(dhcp-telephony)#exit
+```
 
 --
 
@@ -424,9 +466,13 @@ switchport voice vlan 1
 
 # [Debug](https://study-ccna.com/debug-command/)
 
+```shell
 Router#debug ip rip [debug ip icmp] [debug all]
+```
 
+```shell
 Router#no debug ip rip
+```
 
 ---
 
@@ -435,8 +481,6 @@ Router#no debug ip rip
 ## [Transmission Control Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
 
 ## [Internet Protocol](https://en.wikipedia.org/wiki/Internet_Protocol)
-
----
 
 # [DHCP](https://pt.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
 
