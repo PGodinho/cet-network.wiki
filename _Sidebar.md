@@ -1,5 +1,17 @@
 # Side Bar
 
+## CET-NETWORK & SYSADMIN
+
+CET-Packet Tracer
+
+CET-LINUX
+
+OSI
+
+---
+
+
+
 ## [NixOS.WIKI](https://nixos.wiki/)
 
 ## [LINUX.ORG](https://www.linux.org/)

@@ -6,6 +6,16 @@ Testing how it works...
 
 ---
 
+Maqueta de trabalho de Grupo.
+
+Repositório de Ensaios de configuração 
+
+Relatórios
+
+Ferramenta Publica Collaborativa online.
+
+---
+
 ## [freedesktop.org](https://www.freedesktop.org/wiki/)
 
 ## [LINUX](https://en.wikipedia.org/wiki/Linux)
