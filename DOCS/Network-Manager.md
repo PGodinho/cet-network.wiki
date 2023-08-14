@@ -8,7 +8,7 @@
 
 ### [NETWORK INTERFACE CONTROLLER](https://en.wikipedia.org/wiki/Network_interface_controller)
 
-**NIC** - Also known as a **Nettwork Interface Card.**
+**NIC** - Also known as a **Network Interface Card.**
 
 #### [Network-Manager](https://networkmanager.dev/)
 
