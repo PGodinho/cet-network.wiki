@@ -10,11 +10,11 @@
 
 #### [Netplan.io](https://netplan.io/)
 
-### APACHE
+### [APACHE.ORG](https://www.apache.org/)
 
-### SAMBA
+### [SAMBA.ORG](https://www.samba.org/)
 
-## CISCO
+## [CISCO](https://www.cisco.com/c/pt_pt/about/sitemap.html)
 
 ### CISCO IOS
 

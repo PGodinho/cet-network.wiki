@@ -606,9 +606,9 @@ Router#(config-if)# clock rate 64000
 
 ACL Rules STD - Reverse Mask
 
-0.0.0.0 Host
+0.0.0.0 for Host
 
-0.0.0.255 NETWORK
+0.0.0.255 for NETWORK
 
 ---
 

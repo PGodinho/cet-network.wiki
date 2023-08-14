@@ -6,12 +6,18 @@ This is just one Test
 
 ---
 
+## [freedesktop.org](https://www.freedesktop.org/wiki/)
+
 ## LINUX
 
-NIC
+## Network
 
-NETWORK INTERFACE CARD
+[NetworkComputing](https://www.networkcomputing.com/)
 
-FIREWALL
+### [NETWORK INTERFACE CONTROLLER](https://en.wikipedia.org/wiki/Network_interface_controller)
+
+NIC - Also known as a **network interface card**
+
+## FIREWALL
 
 ## [CISCO IOS](https://github.com/PGodinho/cet-network/wiki/Packet-Tracer-IOS)
