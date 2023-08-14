@@ -2,7 +2,7 @@
 
 ## CET-NETWORK & SYSADMIN
 
-### CET-Packet Tracer
+### [CET-Packet Tracer](DOCS\CET-Packet-Tracer-IOS.md)
 
 ### CET-LINUX
 
