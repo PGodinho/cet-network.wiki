@@ -1,6 +1,6 @@
 # [CISCO IOS](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/configuration/15mt/fundamentals-15-mt-book/cf-cli-basics.html)
 
-### [VSC Cisco IOS Syntax](https://marketplace.visualstudio.com/items?itemName=jamiewoodio.cisco)
+## [VSC Cisco IOS Syntax](https://marketplace.visualstudio.com/items?itemName=jamiewoodio.cisco)
 
 ## [Meraki](https://documentation.meraki.com/)
 
@@ -13,6 +13,10 @@ Router>enable
 ## ADMIN Accesss
 
 Acesso administrativo
+
+```shell
+Router>enable
+```
 
 ```shell
 Router>reload startup-config
@@ -34,6 +38,32 @@ Nome
 Router(config)#hostname nameDoHost
 ```
 
+### Save Settings
+
+```Shell
+Router#
+```
+
+```shell
+Router#show running-config
+```
+
+```Shell
+Router#show startup-config
+```
+
+```Shell
+Router#copy running-config startup-config
+```
+
+```shell
+Router#end
+```
+
+```shell
+Router>write
+```
+
 ### [Banner](https://networklessons.com/cisco/ccie-routing-switching/how-to-configure-cisco-ios-banners)
 
 #### Mensagem
@@ -48,6 +78,10 @@ Router(config)#interface FastEthernet0/1
 
 ```shell
 Router(config-if)#description #####
+```
+
+```shell
+Router(config-if)#end
 ```
 
 ```shell
@@ -158,13 +192,13 @@ Router(config-it)#no shutdown
 
 ## [RIP](https://en.wikipedia.org/wiki/Routing_Information_Protocol) ( *Routing Information Protocol* )
 
+Padrão para troca de informações entre os *[gateways](https://pt.wikipedia.org/wiki/Gateway "Gateway")* e *[hosts](https://pt.wikipedia.org/wiki/Host "Host")*.
+
 Projetado para redes com tamanho moderado, que utilizam uma tecnologia razoavelmente homogénea
 
-RIP2, é uma evolução do RIP, e destina-se a expandir a quantidade de informação útil carregada nos pacotes e também adicionar uma medida de segurança
+RIP2, é uma evolução do RIP, e destina-se a expandir a quantidade de informação útil carregada nos pacotes e também adicionar uma medida de segurança.
 
 ### [How to configure RIP on a Cisco router](https://networklessons.com/rip/how-to-configure-rip-on-a-cisco-router)
-
----
 
 ```shell
 Router(config)#router rip
@@ -181,6 +215,18 @@ Router(config)#network 192.168.1.0 #rede 1 // no network --> erase
 ```shell
 Router(config)#network 145.23.23.0 #rede 2
 ```
+
+#### [Debug](https://study-ccna.com/debug-command/)
+
+```shell
+Router#debug ip rip [debug ip icmp] [debug all]
+```
+
+```shell
+Router#no debug ip rip
+```
+
+---
 
 ## [Telnet](https://en.wikipedia.org/wiki/Telnet)
 
@@ -219,8 +265,6 @@ Router(config-line)#exec-timeout 120 #segundos
 ```shell
 Router(config-line)#exit
 ```
-
----
 
 ## SSH Config
 
@@ -290,32 +334,6 @@ Router#show running-config
 
 ```shell
 Router#exit
-```
-
-## Save Settings
-
-```Shell
-Router#
-```
-
-```shell
-Router#show running-config
-```
-
-```Shell
-Router#show startup-config
-```
-
-```Shell
-Router#copy running-config startup-config
-```
-
-```shell
-Router>end
-```
-
-```shell
-Router>write
 ```
 
 ## [VLAN](https://pt.wikipedia.org/wiki/Virtual_LAN)
@@ -464,18 +482,6 @@ switchport voice vlan 1
 
 ---
 
-# [Debug](https://study-ccna.com/debug-command/)
-
-```shell
-Router#debug ip rip [debug ip icmp] [debug all]
-```
-
-```shell
-Router#no debug ip rip
-```
-
----
-
 # [TCP/IP](https://pt.wikipedia.org/wiki/Endere%C3%A7o_IP)
 
 ## [Transmission Control Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
@@ -486,47 +492,85 @@ Router#no debug ip rip
 
 ## [Dynamic Host Configuration Protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
 
+```shell
 Router>enable
+```
 
+```shell
 Router(config)#configure terminal
+```
 
+```shell
 Router(config)#ip dhcp pool DHCPSERVER
+```
 
+```shell
 Router(dhcp-config)#network 10.10.10.0 255.255.255.0
+```
 
+```shell
 Router(dhcp-config)#default-router 10.10.10.254
+```
 
+```shell
 Router(dhcp-config)#dns-server 30.30.30.30
+```
 
+```shell
 Router(dhcp-config)#exit
+```
 
+```shell
 Router(config)#exit
+```
 
-# NTP
+# [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol)
 
+**Network Time Protocol** ( **NTP** ) is a [networking protocol](https://en.wikipedia.org/wiki/Networking_protocol "Networking protocol") for [clock synchronization](https://en.wikipedia.org/wiki/Clock_synchronization "Clock synchronization") between computer systems.
+
+```shell
 Router>enable
+```
 
+```shell
 Router(config)#configure terminal
+```
 
+```shell
 Router(config)#ntp server xx.xx.xx.xx
+```
 
+```shell
 Router(config)#exit
+```
 
+```shell
 Router#copy running-config startup-config
+```
 
 Destination filename [startup-config]?
 
+```shell
 Router#write
+```
 
 SHOW Options:
 
+```shell
 Router#show ntp status
+```
 
+```shell
 Router#show ntp associations
+```
 
+```shell
 Router#show clock
+```
 
+```shell
 Router#show detail
+```
 
 # [Set Clock Rate on Router Serial Interface](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/command/ir-cr-book/ir-c2.html)
 
@@ -540,9 +584,13 @@ Equipment or devices which provide clocking to other devices. Master
 
 ---
 
+```shell
 Router>enable
+```
 
+```enable
 Router#(config-if)# clock rate 64000
+```
 
 ---
 
