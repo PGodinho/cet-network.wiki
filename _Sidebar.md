@@ -1,6 +1,6 @@
 # Side Bar
 
-## [CET-NETWORK &amp; SYSADMIN](https://github.com/PGodinho/cet-network/wiki)
+## [HOME](https://github.com/PGodinho/cet-network/wiki)
 
 ### [CET-Packet Tracer](https://github.com/PGodinho/cet-network/wiki/CET-Packet-Tracer-IOS)
 
