@@ -216,7 +216,7 @@ Router(config)#network 192.168.1.0 #rede 1 // no network --> erase
 Router(config)#network 145.23.23.0 #rede 2
 ```
 
-#### [Debug](https://study-ccna.com/debug-command/)
+### [Debug](https://study-ccna.com/debug-command/)
 
 ```shell
 Router#debug ip rip [debug ip icmp] [debug all]
@@ -576,7 +576,7 @@ Router#show clock
 Router#show detail
 ```
 
-# [Set Clock Rate on Router Serial Interface](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/command/ir-cr-book/ir-c2.html)
+## [Set Clock Rate on Router Serial Interface](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/command/ir-cr-book/ir-c2.html)
 
 ## DTE (Data Terminating Equipment)
 
