@@ -1,4 +1,4 @@
-# Side Bar
+# Links
 
 ## [HOME](https://github.com/PGodinho/cet-network/wiki)
 
@@ -6,7 +6,7 @@
 
 ### CET-LINUX
 
-### [OSI](https://en.wikipedia.org/wiki/OSI_model)
+### [OSI](https://github.com/PGodinho/cet-network/wiki/OSI)
 
 ---
 
