@@ -612,20 +612,32 @@ ACL Rules STD - Reverse Mask
 
 ---
 
+```shell
 RT(config)#access-list 1 deny 192.168.1.0  0.0.0.255
+```
 
+```shell
 RT(config)#access-list 2 permit 192.168.7.0  0.0.0.255
+```
 
+```shell
 RT(config)#access-list 2 permit any
+```
 
+```shell
 RT(config)#int fa 0/0  		(192.168.1.0)
+```
 
+```shell
 RT(config)#int fa 1/0 		(10.0.0.0)
+```
 
+```shell
 RT(config-if)#ip access-group 2  out
+```
 
----
-
+```shell
 RT# show access-list
+```
 
 ---
