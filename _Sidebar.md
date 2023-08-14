@@ -16,6 +16,6 @@
 
 ## [CISCO](https://www.cisco.com/c/pt_pt/about/sitemap.html)
 
-### CISCO IOS
+### [CISCO IOS](https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-technologies/index.html)
 
-### CISCO CCNA
+### [CISCO CCNA](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html)
