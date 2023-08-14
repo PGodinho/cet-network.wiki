@@ -468,13 +468,17 @@ Router(config-telephony)#auto assign 1 to 3
 Router(dhcp-telephony)#exit
 ```
 
---
+Phone Config:
 
+```shell
 ephone-dn 1
+```
 
+```shell
 number 1002
+```
 
-Switch
+Switch config:
 
 int range f0/1-3
 
