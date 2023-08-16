@@ -480,9 +480,13 @@ number 1002
 
 Switch config:
 
+```shell
 int range f0/1-3
+```
 
+```shell
 switchport voice vlan 1
+```
 
 ---
 
@@ -526,6 +530,32 @@ Router(dhcp-config)#exit
 
 ```shell
 Router(config)#exit
+```
+
+IP DHCP excluded-address (excluir os 20 primeiros IP's)
+
+```shell
+Router>enable
+```
+
+```shell
+Router>configure terminal
+```
+
+```shell
+Router(config)#ip dhcp excluded-address 10.10.10.1 10.10.10.20
+```
+
+```shell
+Router(config)#ip dhcp excluded-address 10.10.10.250 10.10.10.254
+```
+
+```shell
+Router(config)#end
+```
+
+```shell
+Router>write
 ```
 
 # [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol)
