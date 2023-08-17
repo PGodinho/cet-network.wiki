@@ -10,7 +10,7 @@
 
 ### [Cisco Interface name Format](https://www.cisco.com/assets/sol/sb/Switches_Emulators_v2_3_5_xx/help/350_550/index.html#page/tesla_350_550_olh/ts_getting_started_01_22.html)
 
-<interface-type> <slot> / <port>
+`<interface-type> <slot> / <port>`
 
 | Interface         | <interface-type>   |
 | ----------------- | ------------------ |
@@ -702,3 +702,12 @@ Ligaçãode dados de altavelocidade
 A comunicação é feita dividindo o pack em quadros (frame) de forma a acelerar o envio, no entanto é uma rede não confiável pois não temcontrolo de erros nem de fluxo.
 
 Baseia-se num circuito“virtual” onde as portas são utilizadas para a partilha de frames.
+
+A estratégia é criar uma tabela com as ligações necessárias, em cada Porta Série, atribuir uma DLCI para cada ligação (router).
+
+
+![1692282478736](image/CET-Packet-Tracer-IOS/1692282478736.png)
+
+Permite uma melhor visualização das ligações a manipular:
+
+![1692282312694](image/CET-Packet-Tracer-IOS/1692282312694.png)
