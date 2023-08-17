@@ -713,6 +713,7 @@ Router(config-if)#encapsulation frame-relay
 A estratégia é criar uma tabela com as ligações necessárias, em cada Porta Série, atribuir uma DLCI para cada ligação (router).
 ![](https://github.com/PGodinho/cet-network/blob/main/image/dlci-table.png)
 
+
 Permite uma melhor visualização das ligações a manipular:
 ![](https://github.com/PGodinho/cet-network/blob/main/image/frame-relay-table.png)
 
