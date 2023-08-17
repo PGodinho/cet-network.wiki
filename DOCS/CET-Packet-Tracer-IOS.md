@@ -12,14 +12,14 @@
 
 `<interface-type> <slot> / <port>`
 
-| Interface         | <interface-type>   |
-| ----------------- | ------------------ |
-| Ethernet          | Ethernet           |
-| FastEthernet      | FastEthernet       |
-| GigabitEthernet   | GigabitEthernet    |
-| 10GigabitEthernet | TenGigabitEthernet |
-| Serial            | Serial             |
-| ISDN BRI          | BRI                |
+| Interface         | `<interface-type>` |
+| ----------------- | -------------------- |
+| Ethernet          | Ethernet             |
+| FastEthernet      | FastEthernet         |
+| GigabitEthernet   | GigabitEthernet      |
+| 10GigabitEthernet | TenGigabitEthernet   |
+| Serial            | Serial               |
+| ISDN BRI          | BRI                  |
 
 ## [Meraki](https://documentation.meraki.com/)
 
@@ -712,7 +712,8 @@ Router(config-if)#encapsulation frame-relay
 
 A estratégia é criar uma tabela com as ligações necessárias, em cada Porta Série, atribuir uma DLCI para cada ligação (router).
 
-![1692282478736](image/CET-Packet-Tracer-IOS/1692282478736.png)
+
+![DOCS\image\CET-Packet-Tracer-IOS\dlci-table.png](image/CET-Packet-Tracer-IOS/1692282478736.png)
 
 Permite uma melhor visualização das ligações a manipular:
 
