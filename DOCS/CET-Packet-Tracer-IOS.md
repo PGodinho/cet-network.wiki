@@ -703,11 +703,19 @@ A comunicação é feita dividindo o pack em quadros (frame) de forma a acelerar
 
 Baseia-se num circuito“virtual” onde as portas são utilizadas para a partilha de frames.
 
-A estratégia é criar uma tabela com as ligações necessárias, em cada Porta Série, atribuir uma DLCI para cada ligação (router).
+```shell
+Router>enable
+Router#configure terminal
+Router(config)#interface serial 0/0/0
+Router(config-if)#encapsulation frame-relay
+```
 
+A estratégia é criar uma tabela com as ligações necessárias, em cada Porta Série, atribuir uma DLCI para cada ligação (router).
 
 ![1692282478736](image/CET-Packet-Tracer-IOS/1692282478736.png)
 
 Permite uma melhor visualização das ligações a manipular:
 
 ![1692282312694](image/CET-Packet-Tracer-IOS/1692282312694.png)
+
+---
