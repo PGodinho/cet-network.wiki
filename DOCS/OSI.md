@@ -4,8 +4,6 @@
 
 ---
 
-
-
 ![1692289179058](image/OSI/1692289179058.png)
 
 From Wikipedia, the free encyclopedia
@@ -22,5 +20,3 @@ From Wikipedia, the free encyclopedia
 | *[v](https://en.wikipedia.org/wiki/Template:OSI_model "Template:OSI model")* [t](https://en.wikipedia.org/wiki/Template_talk:OSI_model "Template talk:OSI model")* [e](https://en.wikipedia.org/w/index.php?title=Template:OSI_model&action=edit)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
 ---
-
-Test
