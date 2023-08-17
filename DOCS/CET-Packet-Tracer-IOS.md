@@ -711,9 +711,16 @@ Router(config-if)#encapsulation frame-relay
 ```
 
 A estratégia é criar uma tabela com as ligações necessárias, em cada Porta Série, atribuir uma DLCI para cada ligação (router).
+![](https://github.com/PGodinho/cet-network/blob/main/image/dlci-table.png)![1692289461194](image/CET-Packet-Tracer-IOS/1692289461194.png)
 
 The DLCI is a number that identifies the logical circuit between the router and the frame relay switch.
 
+![1692289482117](image/CET-Packet-Tracer-IOS/1692289482117.png)
+
 Permite uma melhor visualização das ligações a manipular:
+=============================================================
+
+Permite uma melhor visualização das ligações a manipular:
+![](https://github.com/PGodinho/cet-network/blob/main/image/frame-relay-table.png)
 
 ---
