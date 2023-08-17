@@ -2,6 +2,25 @@
 
 ## [VSC Cisco IOS Syntax](https://marketplace.visualstudio.com/items?itemName=jamiewoodio.cisco)
 
+**`enable`** :- This command is used to enter in privileged exec mode.
+
+**`configure terminal`** :- This command is used to enter in global configuration mode.
+
+**`interface serial 0/0/0`** :- This command is used to enter in interface mode.
+
+### [Cisco Interface name Format](https://www.cisco.com/assets/sol/sb/Switches_Emulators_v2_3_5_xx/help/350_550/index.html#page/tesla_350_550_olh/ts_getting_started_01_22.html)
+
+<interface-type> <slot> / <port>
+
+| Interface         | <interface-type>   |
+| ----------------- | ------------------ |
+| Ethernet          | Ethernet           |
+| FastEthernet      | FastEthernet       |
+| GigabitEthernet   | GigabitEthernet    |
+| 10GigabitEthernet | TenGigabitEthernet |
+| Serial            | Serial             |
+| ISDN BRI          | BRI                |
+
 ## [Meraki](https://documentation.meraki.com/)
 
 ## [Router Network](https://router-network.com/)
@@ -675,3 +694,11 @@ RT# show access-list
 ```
 
 ---
+
+# [Frame Relay](https://content.cisco.com/chapter.sjs?uri=/searchable/chapter/content/en/us/td/docs/ios-xml/ios/wan_frly/configuration/15-s/wan-frly-15-s-book/wan-cfg-frm-rly.html.xml)
+
+Ligaçãode dados de altavelocidade
+
+A comunicação é feita dividindo o pack em quadros (frame) de forma a acelerar o envio, no entanto é uma rede não confiável pois não temcontrolo de erros nem de fluxo.
+
+Baseia-se num circuito“virtual” onde as portas são utilizadas para a partilha de frames.
