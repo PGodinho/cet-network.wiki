@@ -1,6 +1,12 @@
 # [OSI - MODEL](https://en.wikipedia.org/wiki/OSI_model)
 
+![1692289131367](image/OSI/1692289131367.png)
 
+---
+
+
+
+![1692289179058](image/OSI/1692289179058.png)
 
 From Wikipedia, the free encyclopedia
 
