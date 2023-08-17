@@ -718,9 +718,7 @@ The DLCI is a number that identifies the logical circuit between the router and 
 ![1692289482117](image/CET-Packet-Tracer-IOS/1692289482117.png)
 
 Permite uma melhor visualização das ligações a manipular:
-=============================================================
 
-Permite uma melhor visualização das ligações a manipular:
 ![](https://github.com/PGodinho/cet-network/blob/main/image/frame-relay-table.png)
 
 ---
