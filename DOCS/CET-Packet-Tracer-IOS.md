@@ -134,7 +134,7 @@ Router(config)#line console 0
 ```
 
 ```shell
-Router(config-line)#password password (consola)
+Router(config-line)#password Passw0rd. (consola)
 ```
 
 ```shell
