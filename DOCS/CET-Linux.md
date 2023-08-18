@@ -68,9 +68,17 @@ gpasswd -a username sudo
 usermod -aG wheel username
 ```
 
-nano /etc/sudoers [full access]
+#### [full access]
 
+```bash
+nano /etc/sudoers
+```
+
+```bash
 username ALL=(ALL:ALL) ALL
+```
+
+#### Delete
 
 ```
 deluser username
@@ -120,7 +128,7 @@ sudo passwd
 
 ---
 
-# Window Manager
+# [Window Manager](https://en.wikipedia.org/wiki/Window_manager)
 
 # [APT Repository](https://www.linuxfordevices.com/tutorials/ubuntu/remove-an-apt-repository-ubuntu)
 
