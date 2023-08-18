@@ -4,7 +4,7 @@
 
 ### [CET-Packet Tracer](https://github.com/PGodinho/cet-network/wiki/CET-Packet-Tracer-IOS)
 
-### CET-LINUX
+### [CET-LINUX](https://github.com/PGodinho/cet-network/wiki/CET-Linux)
 
 ### [OSI](https://github.com/PGodinho/cet-network/wiki/OSI)
 
