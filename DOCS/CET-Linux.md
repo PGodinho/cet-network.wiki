@@ -1,14 +1,14 @@
-Who & Where ?
+# LINUX
 
----
+## Who & Where ?
 
-Who:
+### Who:
 
 ```bash
 whoami
 ```
 
-Where:
+### Where:
 
 ```bash
 pwd
@@ -18,21 +18,27 @@ pwd
 
 ---
 
-System
+#### System
 
-[`lshw`](https://linux.die.net/man/1/lshw)
+```bash
+lshw
+```
 
 ### Dump to HTML
-
-lshw -html > system.html
-
-`cd /home/user/public_html/`
 
 ```bash
 lshw -html > system.html
 ```
 
-## [Users &amp;Groups](https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/)
+```bash
+cd /home/user/public_html/
+```
+
+```bash
+lshw -html > system.html
+```
+
+## [Users and Groups](https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/)
 
 ### **useradd** [OPTIONS] USERNAME
 
@@ -40,25 +46,27 @@ lshw -html > system.html
 useradd username
 ```
 
-[user with home folder]
+### [user with home folder]
 
-```
+```bash
 useradd -m username
 ```
 
-```
+```bash
 useradd -m username -G sudo
 ```
 
-```
+```bash
 usermod -aG sudo username
 ```
 
-```
+```bash
 gpasswd -a username sudo
 ```
 
-usermod **-aG** wheel username
+```bash
+usermod -aG wheel username
+```
 
 nano /etc/sudoers [full access]
 
@@ -86,23 +94,29 @@ deluser --remove-all-files username
 
 ## [ROOT Login](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/v2v_guide/preparation_before_the_p2v_migration-enable_root_login_over_ssh)
 
+```bash
 /etc/ssh/sshd_config
-
-PermitRootLogin yes
-
 ```
+
+#PermitRootLogin yes
+
+```bash
 sudo sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
 ```
 
-```
+```bash
 sudo systemctl restart ssh
 ```
 
-```
+```bash
 sudo passwd
 ```
 
-cockpit	/etc/cockpit/disallowed-users
+### Cockpit
+
+```bash
+/etc/cockpit/disallowed-users
+```
 
 ---
 
@@ -112,7 +126,9 @@ cockpit	/etc/cockpit/disallowed-users
 
 [Methods To Remove an APT](https://www.linuxfordevices.com/tutorials/ubuntu/remove-an-apt-repository-ubuntu)
 
+```bash
 add-apt-repository --remove ppa:linuxuprising/java
+```
 
 # [NetworkManager](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/core-network-guide#BKMK_planning)
 
@@ -172,23 +188,27 @@ systemctl start|stop|restart|status networking.service
 
 The **systemctl** utility clears any existing environment variables and ensures correct execution.
 
-ifconfig ethx *xxx.xxx.xxx.xxx* netmask *xxx.xxx.xxx.xxx*
+```bash
+ifconfig ethx xxx.xxx.xxx.xxx netmask xxx.xxx.xxx.xxx
+```
 
 ### List Services
 
+```bash
 systemctl list-unit-files --type=service
+```
 
 ## NetworkManager
 
 ### Interface not managed
 
+```bash
 /etc/NetworkManager/conf.d/10-globally-managed-devices.conf
+```
 
 ---
 
-netplan
-
----
+## Netplan
 
 ### [Restart Network Interface in Linux](https://www.cyberciti.biz/faq/linux-restart-network-interface/)
 
@@ -496,7 +516,6 @@ To quit the [vi](https://kb.iu.edu/d/adxz) editor without saving any changes you
    This will quit the editor, and all changes you have made to the document will be lost.
 
 # [Install KVM on Ubuntu Linux](https://adamtheautomator.com/ubuntu-install-kvm/)
-
 
 # [Kali.org](https://www.kali.org/)
 
