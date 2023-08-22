@@ -242,7 +242,9 @@ isc-dhcp-server
 
 ### DHCP Config
 
+```bash
 /etc/default/isc-dhcp-server
+```
 
 INTERFACES v4 = "eth0"
 
@@ -283,7 +285,7 @@ nano /etc/resolv.conf
 
 ---
 
-#### [Bind9](https://bind9.readthedocs.io/en/latest/index.html)
+### [Bind9](https://bind9.readthedocs.io/en/latest/index.html)
 
 ### Set Hostname
 
