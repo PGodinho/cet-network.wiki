@@ -16,7 +16,7 @@ pwd
 
 #### What can I do?
 
----
+## [RHEL web console](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html-single/managing_systems_using_the_rhel_7_web_console/index#what-is-the-RHEL-web-console_getting-started-with-the-web-console)
 
 #### System
 
@@ -158,7 +158,9 @@ nmcli device set eth0 managed yes/no
 
 ### [Network Interface Name](https://www.baeldung.com/linux/network-interface-configure)
 
+```bash
 ip -br -4 a
+```
 
 ```
 ls /sys/class/net
