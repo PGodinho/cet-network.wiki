@@ -140,15 +140,13 @@ add-apt-repository --remove ppa:linuxuprising/java
 
 # [NetworkManager](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/core-network-guide#BKMK_planning)
 
+```bash
 nmcli
-
 nmcli d
-
-nmcli conection show
-
+nmcli connection show
 nmcli device show
-
-nmcli device set eth0 managed yes/no
+nmcli device set eth0 managed [yes/no]
+```
 
 ## [Core Network Planning](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/core-network-guide#BKMK_planning)
 
@@ -238,11 +236,11 @@ systemctl list-unit-files --type=service
 
 ---
 
-### DHCP
+# DHCP
 
 isc-dhcp-server
 
-#### DHCP Config
+### DHCP Config
 
 /etc/default/isc-dhcp-server
 
@@ -260,7 +258,7 @@ authoritative;
 
 ---
 
-### DNS
+# DNS
 
 #### DNS settings
 
@@ -317,16 +315,7 @@ sudo echo 'nameserver 8.8.8.8' > /etc/resolv.conf
 
 ## [Troubleshoot network connectivity](https://www.a2hosting.com/kb/getting-started-guide/internet-and-networking/troubleshooting-network-connectivity-with-ping-and-traceroute)
 
-$ ping google.com # check Internet connection
-$ traceroute google.com # trace IP packets
-$ ifconfig # check host config
-$ route -n # check routing config
-$ dig [@dns-server.com] host.dom [{a|mx|any}] |less # check host.dom DNS records by dns-server.com # for a {a|mx|any} record
-$ ipchains -L -n |less # check packet filter (2.2 kernel)
-$ iptables -L -n |less # check packet filter (2.4 kernel)
-$ netstat -a # find all open ports
-$ netstat -l --inet # find listening ports
-$ netstat -ln --tcp # find listening TCP ports (numeric)
+`$ ping google.com # check Internet connection $ traceroute google.com # trace IP packets $ ifconfig # check host config $ route -n # check routing config $ dig [@dns-server.com] host.dom [{a|mx|any}] |less # check host.dom DNS records by dns-server.com # for a {a|mx|any} record $ ipchains -L -n |less # check packet filter (2.2 kernel) $ iptables -L -n |less # check packet filter (2.4 kernel) $ netstat -a # find all open ports $ netstat -l --inet # find listening ports $ netstat -ln --tcp # find listening TCP ports (numeric)`
 
 ---
 
@@ -451,6 +440,8 @@ For security reasons apply this only where necessary and not on the whole websit
 
 # [PHP](https://techvblogs.com/blog/install-multiple-php-versions-on-ubuntu-22-04)
 
+# [Install KVM on Ubuntu Linux](https://adamtheautomator.com/ubuntu-install-kvm/)
+
 # [ZSH](https://ohmyz.sh/) - CLI
 
 ## Install :
@@ -524,8 +515,6 @@ To quit the [vi](https://kb.iu.edu/d/adxz) editor without saving any changes you
    ```
 
    This will quit the editor, and all changes you have made to the document will be lost.
-
-# [Install KVM on Ubuntu Linux](https://adamtheautomator.com/ubuntu-install-kvm/)
 
 # [Kali.org](https://www.kali.org/)
 
