@@ -1,6 +1,6 @@
 # [OSI - MODEL](https://en.wikipedia.org/wiki/OSI_model)
 
-![OSI-1](https://github.com/PGodinho/cet-network/blob/main/image/README/OSI_1.png)
+![OSI-1](https://github.com/PGodinho/cet-network/blob/main/image/README/OSI_1.png?raw=true)
 
 ---
 
