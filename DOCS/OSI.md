@@ -1,10 +1,10 @@
 # [OSI - MODEL](https://en.wikipedia.org/wiki/OSI_model)
 
-![1692289131367](image/OSI/1692289131367.png)
+![OSI-1](https://github.com/PGodinho/cet-network/blob/main/image/README/OSI_1.png)
 
 ---
 
-![1692289179058](image/OSI/1692289179058.png)
+![OSI-2](https://github.com/PGodinho/cet-network/blob/main/image/README/OSI_2.png?raw=true)
 
 From Wikipedia, the free encyclopedia
 
