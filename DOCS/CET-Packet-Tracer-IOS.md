@@ -657,11 +657,11 @@ Router#(config-if)# clock rate 64000
 
 # [FireWall - Router](https://www.cisco.com/c/en/us/td/docs/routers/access/1800/1801/software/configuration/guide/scg/firewall.html)
 
-ACL Rules STD - Reverse Mask
+**ACL Rules STD - Reverse Mask**
 
-0.0.0.0 for Host
+**0.0.0.0 for Host**
 
-0.0.0.255 for NETWORK
+**0.0.0.255 for NETWORK**
 
 ---
 
