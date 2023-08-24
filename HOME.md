@@ -12,4 +12,4 @@ Repositório de Ensaios & configuração
 
 Relatórios
 
-Ferramenta Publica Collaborativa online.
+Ferramenta Publica Colaborativa online.
