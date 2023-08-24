@@ -317,10 +317,6 @@ sudo echo 'nameserver 8.8.8.8' > /etc/resolv.conf
 
 ## [Troubleshoot network connectivity](https://www.a2hosting.com/kb/getting-started-guide/internet-and-networking/troubleshooting-network-connectivity-with-ping-and-traceroute)
 
-`$ ping google.com # check Internet connection $ traceroute google.com # trace IP packets $ ifconfig # check host config $ route -n # check routing config $ dig [@dns-server.com] host.dom [{a|mx|any}] |less # check host.dom DNS records by dns-server.com # for a {a|mx|any} record $ ipchains -L -n |less # check packet filter (2.2 kernel) $ iptables -L -n |less # check packet filter (2.4 kernel) $ netstat -a # find all open ports $ netstat -l --inet # find listening ports $ netstat -ln --tcp # find listening TCP ports (numeric)`
-
----
-
 # [SAMBA Share](https://wiki.samba.org/index.php/Main_Page)
 
 ## Domain controller on Linux server
