@@ -293,3 +293,5 @@ Then, we proceeded to cover how to have Samba up and running alongside Fedora Li
 To summarize, if you want to establish a robust solution for centralizing authentication across your network, servers (If one wanted to, one could even join a Windows 10 client to this Samba domain [ *tested with Windows 10 Professional version 20H2* ]) and services, consider using this approach as part of your infrastructure.
 
 Now that you know how to have a Samba as AD and Domain Controller solution
+
+---
