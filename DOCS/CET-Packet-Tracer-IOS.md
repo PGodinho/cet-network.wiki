@@ -715,10 +715,10 @@ A estratégia é criar uma tabela com as ligações necessárias, em cada Porta 
 
 The DLCI is a number that identifies the logical circuit between the router and the frame relay switch.
 
-![1692289482117](image/CET-Packet-Tracer-IOS/1692289482117.png)
+![Frame Relay DLCI](https://github.com/PGodinho/cet-network/blob/main/image/wiki-pics/dlci-table.png?raw=true)
 
 Permite uma melhor visualização das ligações a manipular:
 
-![](https://github.com/PGodinho/cet-network/blob/main/image/frame-relay-table.png)
+![Frame Relay Table](https://github.com/PGodinho/cet-network/blob/main/image/wiki-pics/frame-relay-table.png?raw=true)
 
 ---
