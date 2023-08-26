@@ -2,6 +2,8 @@
 
 ## [HOME](https://github.com/PGodinho/cet-network/wiki)
 
+## [NETWORK](./Docs/Network.md)
+
 ### [CET-Packet Tracer](https://github.com/PGodinho/cet-network/wiki/CET-Packet-Tracer-IOS)
 
 ### [CET-LINUX](https://github.com/PGodinho/cet-network/wiki/CET-Linux)
