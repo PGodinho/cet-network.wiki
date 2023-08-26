@@ -4,7 +4,7 @@
 
 **NIC** - Also known as a **Network Interface Card.**
 
-## [Subnet Calculator](https://www.solarwinds.com/free-tools/advanced-subnet-calculator)
+### [Subnet Calculator](https://www.solarwinds.com/free-tools/advanced-subnet-calculator)
 
 [NetworkComputing](https://www.networkcomputing.com/)
 
