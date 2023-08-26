@@ -4,7 +4,7 @@
 
 ## [OSI](https://github.com/PGodinho/cet-network/wiki/OSI)
 
-## [USERS &amp; GROUPS](https://github.com/PGodinho/cet-network/wiki/UsersAndGroups)
+## [USERS &amp; GROUPS](https://github.com/PGodinho/cet-network/wiki/Users&Groups)
 
 ## [NETWORK](https://github.com/PGodinho/cet-network/wiki/Network)
 
