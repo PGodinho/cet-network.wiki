@@ -10,7 +10,7 @@
 
 ## [DNS](https://github.com/PGodinho/cet-network/wiki/DNS)
 
-## [DHCP](#DHCP)
+## [DHCP](https://github.com/PGodinho/cet-network/wiki/DHCP)
 
 ### [CET-Packet Tracer](https://github.com/PGodinho/cet-network/wiki/CET-Packet-Tracer-IOS)
 
