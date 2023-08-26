@@ -1,6 +1,4 @@
-# [Links](https://github.com/PGodinho/cet-network/wiki)
-
-## [HOME](https://github.com/PGodinho/cet-network/wiki)
+# [HOME](https://github.com/PGodinho/cet-network/wiki)
 
 ## [OSI](https://github.com/PGodinho/cet-network/wiki/OSI)
 
@@ -13,7 +11,6 @@
 ## [DHCP](https://github.com/PGodinho/cet-network/wiki/DHCP)
 
 ## SERVICES
-
 
 ### [CET-Packet Tracer](https://github.com/PGodinho/cet-network/wiki/CET-Packet-Tracer-IOS)
 
