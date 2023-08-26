@@ -2,13 +2,17 @@
 
 ## [HOME](https://github.com/PGodinho/cet-network/wiki)
 
+## [OSI](https://github.com/PGodinho/cet-network/wiki/OSI)
+
+## [USERS &amp; GROUPS](https://github.com/PGodinho/cet-network/wiki/UsersAndGroups)
+
 ## [NETWORK](https://github.com/PGodinho/cet-network/wiki/Network)
+
+## [DNS](https://github.com/PGodinho/cet-network/wiki/DNS)
 
 ### [CET-Packet Tracer](https://github.com/PGodinho/cet-network/wiki/CET-Packet-Tracer-IOS)
 
 ### [CET-LINUX](https://github.com/PGodinho/cet-network/wiki/CET-Linux)
-
-### [OSI](https://github.com/PGodinho/cet-network/wiki/OSI)
 
 ---
 
