@@ -336,7 +336,7 @@ Router(config-line)#transport input ssh
 ```
 
 ```shell
-Router(config-line)#exitshell
+Router(config-line)#exit
 ```
 
 ```shell
