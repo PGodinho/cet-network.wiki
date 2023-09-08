@@ -80,7 +80,7 @@ Router#end
 ```
 
 ```shell
-Router>write
+Router#write
 ```
 
 ### [Banner](https://networklessons.com/cisco/ccie-routing-switching/how-to-configure-cisco-ios-banners)
