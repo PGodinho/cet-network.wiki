@@ -33,19 +33,10 @@ Router>enable
 
 Acesso administrativo
 
-```shell
+```bash
 Router>enable
-```
-
-```shell
 Router>reload startup-config
-```
-
-```shell
 Router#configure terminal
-```
-
-```shell
 Router(config)#
 ```
 
@@ -502,17 +493,17 @@ By default, DHCP service is enabled on all supporting Cisco switches. To use thi
 
 The following table lists the steps that are required to create and configure a DHCP pool.
 
-| **Configuration step** | **Description ( *required command* )**                                                                                                                              |
-| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Configuration step** | **Description ( *required command* )**                                                                                                                    |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Define reserved IP addresses | Use the'ip dhcp excluded-address' command to define the range of reserved IP addresses.                                                                           |
-| Create the DHCP pool         | To create a DHCP pool and enter DHCP pool configuration mode, use the'ip dhcp pool [ *pool name* ]' command.                                                    |
-| Define IP range for lease    | use the 'network [ *network ID* ] [ *subnet mask* ]' command to define the range of IP addresses. DHCP uses this range to provide IP configuration to clients. |
-| Set default gateway IP       | To set the default gateway IP address, use the 'default-router [ *IP address of the default gateway* ]' command.                                                 |
-| Set DNS server IP            | To set the DNS server IP address, use the'dns-server [ *IP address of the DNS server* ]' command.                                                               |
+| Create the DHCP pool         | To create a DHCP pool and enter DHCP pool configuration mode, use the'ip dhcp pool [*pool name* ]' command.                                                     |
+| Define IP range for lease    | use the 'network [*network ID* ] [ *subnet mask* ]' command to define the range of IP addresses. DHCP uses this range to provide IP configuration to clients. |
+| Set default gateway IP       | To set the default gateway IP address, use the 'default-router [*IP address of the default gateway* ]' command.                                                 |
+| Set DNS server IP            | To set the DNS server IP address, use the'dns-server [*IP address of the DNS server* ]' command.                                                                |
 
 Create three DHCP pools by using the above configuration steps.
 
-```
+```bash
 Switch>enable
 Switch#configure terminal
 Switch(config)#ip dhcp excluded-address 10.0.0.1 10.0.0.10
@@ -592,8 +583,6 @@ Router(config-subif)#ip address 30.0.0.1 255.0.0.0
 Router(config-subif)#exit
 Router(config)#
 ```
-
-
 
 ## [VOIP](https://pt.wikipedia.org/wiki/Voz_sobre_IP)
 
