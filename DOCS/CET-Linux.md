@@ -1,14 +1,14 @@
 # LINUX
 
-## Who & Where ?
+## Who & Where?
 
-### Who:
+### Who
 
 ```bash
 whoami
 ```
 
-### Where:
+### Where
 
 ```bash
 pwd
@@ -18,7 +18,7 @@ pwd
 
 ## [RHEL web console](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html-single/managing_systems_using_the_rhel_7_web_console/index#what-is-the-RHEL-web-console_getting-started-with-the-web-console)
 
-#### System
+### System
 
 ```bash
 lshw
@@ -42,7 +42,7 @@ lshw -html > system.html
 
 ### **useradd** [OPTIONS] USERNAME
 
-```
+```bash
 useradd username
 ```
 
@@ -80,11 +80,11 @@ username ALL=(ALL:ALL) ALL
 
 #### Delete
 
-```
+```bash
 deluser username
 ```
 
-```
+```bash
 deluser --remove-all-files username
 ```
 
@@ -106,7 +106,7 @@ deluser --remove-all-files username
 /etc/ssh/sshd_config
 ```
 
-#PermitRootLogin yes
+ #PermitRootLogin yes
 
 ```bash
 sudo sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
@@ -128,9 +128,9 @@ sudo passwd
 
 ---
 
-# [Window Manager](https://en.wikipedia.org/wiki/Window_manager)
+## [Window Manager](https://en.wikipedia.org/wiki/Window_manager)
 
-# [APT Repository](https://www.linuxfordevices.com/tutorials/ubuntu/remove-an-apt-repository-ubuntu)
+## [APT Repository](https://www.linuxfordevices.com/tutorials/ubuntu/remove-an-apt-repository-ubuntu)
 
 [Methods To Remove an APT](https://www.linuxfordevices.com/tutorials/ubuntu/remove-an-apt-repository-ubuntu)
 
@@ -138,7 +138,7 @@ sudo passwd
 add-apt-repository --remove ppa:linuxuprising/java
 ```
 
-# [NetworkManager](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/core-network-guide#BKMK_planning)
+## [NetworkManager](https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/core-network-guide#BKMK_planning)
 
 ```bash
 nmcli
@@ -158,13 +158,7 @@ nmcli device set eth0 managed [yes/no]
 
 ```bash
 ip -br -4 a
-```
-
-```
 ls /sys/class/net
-```
-
-```
 ip link set eth0 up/down
 ```
 
@@ -172,25 +166,25 @@ ip link set eth0 up/down
 
 #### Network Config - Scripts
 
-```
+```bash
 nano /etc/network/interfaces
 ```
 
-```
+```bash
 ifup
 ```
 
-```
+```bash
 ifdown
 ```
 
-```
+```bash
 ifquery
 ```
 
 ### Running Network Script
 
-```
+```bash
 systemctl start|stop|restart|status networking.service
 ```
 
@@ -230,13 +224,13 @@ systemctl list-unit-files --type=service
 
 #### [IPTables](https://manpages.debian.org/unstable/iptables/iptables.8.en.html)
 
-# [FRRouting](https://frrouting.org/)
+## [FRRouting](https://frrouting.org/)
 
 [Router](https://frrouting.org/)
 
 ---
 
-# DHCP
+## DHCP
 
 isc-dhcp-server
 
@@ -260,11 +254,11 @@ authoritative;
 
 ---
 
-# DNS
+## DNS
 
-#### DNS settings
+### DNS settings
 
-##### [Make Permanent DNS Changes on resolv.conf in Linux](https://kifarunix.com/make-permanent-dns-changes-on-resolv-conf-in-linux/)
+#### [Make Permanent DNS Changes on resolv.conf in Linux](https://kifarunix.com/make-permanent-dns-changes-on-resolv-conf-in-linux/)
 
 install resolvconf
 
@@ -275,7 +269,7 @@ nameserver 8.8.4.4
 
 --
 
-```
+```bash
 resolvconf -u
 ```
 
@@ -289,9 +283,10 @@ nano /etc/resolv.conf
 
 ### Set Hostname
 
+```bash
 hostnamectl set-hostname --static "_ServerName"_
-
 hostnamectl set-hostname --pretty "_ServerName"_
+```
 
 ### Local addresses inside your network
 
@@ -317,9 +312,9 @@ sudo echo 'nameserver 8.8.8.8' > /etc/resolv.conf
 
 ## [Troubleshoot network connectivity](https://www.a2hosting.com/kb/getting-started-guide/internet-and-networking/troubleshooting-network-connectivity-with-ping-and-traceroute)
 
-# [SAMBA Share](https://wiki.samba.org/index.php/Main_Page)
+## [SAMBA Share](https://wiki.samba.org/index.php/Main_Page)
 
-## Domain controller on Linux server
+### Domain controller on Linux server
 
 How to use *[Samba](https://www.samba.org/samba/what_is_samba.html)* as a reliable domain controller Linux server.
 
@@ -340,7 +335,7 @@ Add an entry to map your host’s FQDN and static IP address.
 
 ![Hosts](https://github.com/PGodinho/cet-network/blob/main/image/wiki-pics/etc-hosts.png?raw=true)
 
-Save the  *hosts * (/etc/hosts) file and exit the editor.
+Save the  *hosts* (/etc/hosts) file and exit the editor.
 
 ### FQDN Resolution
 
@@ -362,17 +357,17 @@ samba-tool domain provision
 
 --dns-backend=SAMBA_INTERNAL
 
-# [SAMBA AD](https://wiki.samba.org/index.php/Main_Page)
+## [SAMBA AD](https://wiki.samba.org/index.php/Main_Page)
 
 ## [Dimensioning a Samba Active Directory server](https://samba.tranquil.it/doc/en/samba_fundamentals/samba_server_dimensionning.html#dimensioning-a-samba-active-directory-server)
 
 ## [Installing and configuring a Samba-AD server](https://samba.tranquil.it/doc/en/samba_config_server/samba_conf_index.html)
 
-# APACHE
+## APACHE
 
 ## Folder permissions for a website
 
-##### The right folder permissions for a website on a Linux server
+### The right folder permissions for a website on a Linux server
 
 Say you have a website running on Linux. What are the correct permissions for the folder that contains the HTML, CSS, images, JavaScript files and so on?
 
@@ -394,7 +389,7 @@ To get started, login into your server and run the four commands below.
 
 ### 1: set your user as the owner
 
-```
+```bash
 chown -R john /var/www/my-website.com/
 ```
 
@@ -402,7 +397,7 @@ This command sets `john` as the owner of every file and folder inside the direct
 
 ### 2: set the web server as the group owner
 
-```
+```bash
 chgrp -R www-data /var/www/my-website.com/
 ```
 
@@ -410,7 +405,7 @@ This command sets `www-data` as the group owner of every file and folder inside 
 
 ### 3: 750 permissions for everything
 
-```
+```bash
 chmod -R 750 /var/www/my-website.com/
 ```
 
@@ -418,7 +413,7 @@ The third command sets the permissions: read, write and execute (7) for the owne
 
 ### 4: new files and folders inherit group ownership from the parent folder
 
-```
+```bash
 chmod g+s /var/www/my-website.com/
 ```
 
@@ -428,7 +423,7 @@ The last command makes all files/folders created within the directory to automat
 
 If you have folders that need to be writable by the web server, you can just modify the permission values for the group owner so that `www-data` has write access. Run this command on each writable folder:
 
-```
+```bash
 chmod g+w /var/www/my-website.com/<writable-folder>
 ```
 
@@ -436,15 +431,15 @@ For security reasons apply this only where necessary and not on the whole websit
 
 ---
 
-# [PHP](https://techvblogs.com/blog/install-multiple-php-versions-on-ubuntu-22-04)
+## [PHP](https://techvblogs.com/blog/install-multiple-php-versions-on-ubuntu-22-04)
 
-# [Install KVM on Ubuntu Linux](https://adamtheautomator.com/ubuntu-install-kvm/)
+## [Install KVM on Ubuntu Linux](https://adamtheautomator.com/ubuntu-install-kvm/)
 
-# [ZSH](https://ohmyz.sh/) - CLI
+## [ZSH](https://ohmyz.sh/) - CLI
 
-## Install :
+## Install
 
-```
+```bash
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 
@@ -454,15 +449,15 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 
 `omz theme set nameTheme/nameTheme`
 
-# [Geeks4Geeks](https://www.geeksforgeeks.org/)
+## [Geeks4Geeks](https://www.geeksforgeeks.org/)
 
-# ASCII LOGO
+## ASCII LOGO
 
 host /etc/motd
 
 [AANSI Shadow](https://patorjk.com/software/taag/#p=display&f=ANSI%20Shadow&t=Type%20Something%20)
 
-# [VI text editor](https://kb.iu.edu/d/adxz)
+## [VI text editor](https://kb.iu.edu/d/adxz)
 
 The vi text editor has three modes: Command, Input, and Ex.
 
@@ -508,12 +503,12 @@ To quit the [vi](https://kb.iu.edu/d/adxz) editor without saving any changes you
 2. Press `:` (colon). The cursor should reappear at the lower left corner of the screen beside a colon prompt.
 3. Enter the following:
 
-   ```
+   ```bash
     q!
    ```
 
    This will quit the editor, and all changes you have made to the document will be lost.
 
-# [Kali.org](https://www.kali.org/)
+## [Kali.org](https://www.kali.org/)
 
 ## [Kali inside Hyper-V (Guest VM)](https://www.kali.org/docs/virtualization/install-hyper-v-guest-vm/)
