@@ -25,7 +25,7 @@
 
 ## [Router Network](https://router-network.com/)
 
-```Shell
+```shell
 Router>enable
 ```
 
@@ -33,7 +33,7 @@ Router>enable
 
 Acesso administrativo
 
-```bash
+```shell
 Router>enable
 Router>reload startup-config
 Router#configure terminal
@@ -50,27 +50,12 @@ Router(config)#hostname nameDoHost
 
 ### Save Settings
 
-```Shell
+```shell
 Router#
-```
-
-```shell
 Router#show running-config
-```
-
-```Shell
 Router#show startup-config
-```
-
-```Shell
 Router#copy running-config startup-config
-```
-
-```shell
 Router#end
-```
-
-```shell
 Router#write
 ```
 
@@ -80,21 +65,9 @@ Router#write
 
 ```shell
 Router(config)#banner motd #mensagem# [ex: Acesso reservado a utilizadores autorizados]
-```
-
-```shell
 Router(config)#interface FastEthernet0/1
-```
-
-```shell
 Router(config-if)#description #####
-```
-
-```shell
 Router(config-if)#end
-```
-
-```shell
 Router#show interfaces
 ```
 
@@ -104,9 +77,6 @@ Router#show interfaces
 
 ```shell
 Router(config)#enable secret Passw0rd.
-```
-
-```shell
 Router(config)#exit
 ```
 
@@ -114,37 +84,13 @@ Router(config)#exit
 
 ```shell
 Router#configure terminal
-```
-
-```shell
 Router(config)#
-```
-
-```shell
 Router(config)#line console 0
-```
-
-```shell
 Router(config-line)#password Passw0rd. (consola)
-```
-
-```shell
 Router(config-line)#logging synchronous
-```
-
-```shell
 Router(config-line)#history size 0
-```
-
-```shell
 Router(config-line)#exit
-```
-
-```shell
 Router(config)#
-```
-
-```shell
 Router(config)#service password-encryption
 ```
 
@@ -156,46 +102,18 @@ Configuração de Portas
 
 ```shell
 Router#configure terminal
-```
-
-```shell
 Router(config)#
-```
-
-```shell
 Router(config)#interface g0/0
-```
-
-```shell
 Router(config-if)#
-```
-
-```shell
-Router(config-if)#ip address 192.168.1.254 255.255.255.0 	#-->Depende da arquitetura de rede
-```
-
-```shell
+Router(config-if)#ip address 192.168.1.254 255.255.255.0 #-->Depende da arquitetura de rede
 Router(config-if)#no shutdown
-```
-
-```shell
 Router(config-if)# exit
-```
-
-```shell
 Router(config)#interface g0/1
-```
-
-```shell
 Router(config-it)#
-```
-
-```shell
 Router(config-it)#ip address 10.10.10.254 255.255.255.0 #-->Depende da arquitetura de rede
-```
-
-```shell
 Router(config-it)#no shutdown
+Router(config-it)#exit
+Router#
 ```
 
 ---
@@ -212,17 +130,8 @@ RIP2, é uma evolução do RIP, e destina-se a expandir a quantidade de informa�
 
 ```shell
 Router(config)#router rip
-```
-
-```shell
 Router(config)#version 2
-```
-
-```shell
 Router(config)#network 192.168.1.0 #rede 1 // no network --> erase
-```
-
-```shell
 Router(config)#network 145.23.23.0 #rede 2
 ```
 
@@ -230,9 +139,6 @@ Router(config)#network 145.23.23.0 #rede 2
 
 ```shell
 Router#debug ip rip [debug ip icmp] [debug all]
-```
-
-```shell
 Router#no debug ip rip
 ```
 
@@ -242,37 +148,13 @@ Router#no debug ip rip
 
 ```shell
 Router->enable
-```
-
-```shell
 Router->configure terminal
-```
-
-```shell
 Router(config)#line vty 0 15 #abre 16 ligações
-```
-
-```shell
 Router(config)#line vty
-```
-
-```shell
 Router(config-line)#password telnet
-```
-
-```shell
 Router(config-line)#logging synchronous
-```
-
-```shell
 Router(config-line)#history size 15
-```
-
-```shell
 Router(config-line)#exec-timeout 120 #segundos
-```
-
-```shell
 Router(config-line)#exit
 ```
 
@@ -280,69 +162,21 @@ Router(config-line)#exit
 
 ```shell
 Router>
-```
-
-```shell
 Router>enable
-```
-
-```shell
 Router#configure terminal
-```
-
-```shell
 Router(config)#hostname RT-FSociety
-```
-
-```shell
 Router(config)#ip domain-name fsociety.net
-```
-
-```shell
 Router(config)#crypto key generate rsa
-```
-
-```shell
 Router(config)#ip ssh time-out 60 (segundos)
-```
-
-```shell
 Router(config)#ip ssh authentication-retries 2
-```
-
-```shell
 Router(config)#username admin privilege 15 secret cisco
-```
-
-```shell
 Router(config)#line vty 0 15
-```
-
-```shell
 Router(config-line)#login local
-```
-
-```shell
 Router(config-line)#transport input ssh
-```
-
-```shell
 Router(config-line)#exit
-```
-
-```shell
 Router(config)#exit
-```
-
-```shell
 Router#copy running-config startup-config
-```
-
-```shell
 Router#show running-config
-```
-
-```shell
 Router#exit
 ```
 
@@ -352,69 +186,21 @@ Router#exit
 
 ```shell
 Switch>enable
-```
-
-```shell
 Switch>configure terminal
-```
-
-```shell
 Switch(config)#interface vlan 1
-```
-
-```shell
 Switch(config)#ip address 192.168.1.100 255.255.255.0
-```
-
-```shell
 Switch(config)#no shutdown
-```
-
-```shell
 Switch(config)#ip default-gateway ##.##.##.##
-```
-
-```shell
 Switch(config)#show vlan
-```
-
-```shell
 Switch#configure terminal
-```
-
-```shell
 Switch(config)#interface f0/1
-```
-
-```shell
 Switch(config-if)#switchport mode access
-```
-
-```shell
 Switch(config-if)#switchport access vlan 10
-```
-
-```shell
 Switch(config-if)#exit
-```
-
-```shell
 Switch(config)#interface range f0/11-14
-```
-
-```shell
 Switch(config-if-range)#switchport mode access
-```
-
-```shell
 Switch(config-if-range)#switchport access vlan 20
-```
-
-```shell
 Switch(config-if)#switchport mode trunk allow vlan 10
-```
-
-```shell
 Switch(config-if)#switchport mode trunk allow vlan add 20
 ```
 
@@ -424,19 +210,19 @@ Switch(config-if)#switchport mode trunk allow vlan add 20
 
 To create a VLAN, run the following command in global configuration mode.
 
-```
+```shell
 Switch(config)#vlan [VLAN number or name]
 ```
 
 To assign a VLAN to an interface, use the following command.
 
-```
+```shell
 Switch(config-if)#switchport access vlan [VLAN number or name]
 ```
 
 Create 3 VLANs: VLAN 10, VLAN 20, and VLAN 30 by running the following commands.
 
-```
+```shell
 Switch>enable
 Switch#configure terminal
 Switch(config)#vlan 10
@@ -450,7 +236,7 @@ Switch(config)#
 
 Assign **VLAN 10** to *Fa0/1* and  *Fa0/2* , **VLAN 20** to *Fa0/3* and  *Fa0/4* , and **VLAN 30** to *Fa0/5* and  *Fa0/6* .
 
-```
+```shell
 Switch>enable
 Switch#configure terminal
 Switch(config)#interface FastEthernet 0/1
@@ -480,7 +266,7 @@ By default, all switch ports operate in access mode. In access mode, a switch po
 
 In our example, only the port that connects the switch and the router carries the traffic of multiple VLANs. To configure this port as a  **trunk port** , use the **'switchport mode trunk'** command in interface configuration mode.
 
-```
+```shell
 Switch(config)#interface GigabitEthernet 0/1
 Switch(config-if)#switchport mode trunk
 Switch(config-if)#exit
@@ -503,7 +289,7 @@ The following table lists the steps that are required to create and configure a 
 
 Create three DHCP pools by using the above configuration steps.
 
-```bash
+```shell
 Switch>enable
 Switch#configure terminal
 Switch(config)#ip dhcp excluded-address 10.0.0.1 10.0.0.10
@@ -531,7 +317,7 @@ Switch(config)#
 
 DHCP uses the IP address of a VLAN to determine the pool from which it should provide an IP configuration. To assign an IP address to the VLAN, use the following commands.
 
-```
+```shell
 Switch>enable
 Switch#configure terminal
 Switch(config)#interface vlan [vlan name or number]
@@ -540,7 +326,7 @@ Switch(config-if)#ip address [ip address] [subnet mask]
 
 Assign an IP address to each VLAN from the reserved IP address of the corresponding DHCP pool.
 
-```
+```shell
 Switch>enable
 Switch#configure terminal
 Switch(config)#interface vlan 10
@@ -561,7 +347,7 @@ By default, different VLANs cannot communicate with each other. To allow communi
 
 To virtualize the Fa0/0 interface and to configure it to allow communication between different VLANs, use the following configuration on the router.
 
-```
+```shell
 Router>enable
 Router#configure terminal
 Enter configuration commands, one per line. End with CNTL/Z.
@@ -588,79 +374,35 @@ Router(config)#
 
 ### [Packet Tracer 8.1.1 tutorial - IP telephony basic configuration](https://www.packettracernetwork.com/tutorials/voipconfiguration.html)
 
-```shell
-Router
-```
+### Router Config
 
 ```shell
 Router>
-```
-
-```shell
 Router>enable
-```
-
-```shell
 Router#configure terminal
-```
-
-```shell
 Router(config)#ip dhcp pool VOICE
-```
-
-```shell
 Router(dhcp-config)#option 150 ip 10.10.10.254 #atribuir som/voz
-```
-
-```shell
 Router(dhcp-config)#exit
-```
-
-```shell
 Router(config)#
-```
-
-```shell
 Router(config)#telephony-service
-```
-
-```shell
 Router(config-telephony)#max-dn 3 #n.º de telefones
-```
-
-```shell
 Router(config-telephony)#max-ephones 3 #Qtd de telefones fisicos
-```
-
-```shell
 Router(config-telephony)#ip source-address 10.10.10.254 port 2000
-```
-
-```shell
 Router(config-telephony)#auto assign 1 to 3
-```
-
-```shell
 Router(dhcp-telephony)#exit
 ```
 
-Phone Config:
+### Phone Config:
 
 ```shell
 ephone-dn 1
-```
-
-```shell
 number 1002
 ```
 
-Switch config:
+### Switch config:
 
 ```shell
 int range f0/1-3
-```
-
-```shell
 switchport voice vlan 1
 ```
 
@@ -678,33 +420,12 @@ switchport voice vlan 1
 
 ```shell
 Router>enable
-```
-
-```shell
 Router(config)#configure terminal
-```
-
-```shell
 Router(config)#ip dhcp pool DHCPSERVER
-```
-
-```shell
 Router(dhcp-config)#network 10.10.10.0 255.255.255.0
-```
-
-```shell
 Router(dhcp-config)#default-router 10.10.10.254
-```
-
-```shell
 Router(dhcp-config)#dns-server 30.30.30.30
-```
-
-```shell
 Router(dhcp-config)#exit
-```
-
-```shell
 Router(config)#exit
 ```
 
@@ -712,25 +433,10 @@ IP DHCP excluded-address (excluir os 20 primeiros IP's)
 
 ```shell
 Router>enable
-```
-
-```shell
 Router>configure terminal
-```
-
-```shell
 Router(config)#ip dhcp excluded-address 10.10.10.1 10.10.10.20
-```
-
-```shell
 Router(config)#ip dhcp excluded-address 10.10.10.250 10.10.10.254
-```
-
-```shell
 Router(config)#end
-```
-
-```shell
 Router>write
 ```
 
@@ -740,21 +446,9 @@ Router>write
 
 ```shell
 Router>enable
-```
-
-```shell
 Router(config)#configure terminal
-```
-
-```shell
 Router(config)#ntp server xx.xx.xx.xx
-```
-
-```shell
 Router(config)#exit
-```
-
-```shell
 Router#copy running-config startup-config
 ```
 
@@ -768,17 +462,8 @@ SHOW Options:
 
 ```shell
 Router#show ntp status
-```
-
-```shell
 Router#show ntp associations
-```
-
-```shell
 Router#show clock
-```
-
-```shell
 Router#show detail
 ```
 
@@ -796,9 +481,6 @@ Equipment or devices which provide clocking to other devices. Master
 
 ```shell
 Router>enable
-```
-
-```enable
 Router#(config-if)# clock rate 64000
 ```
 
@@ -824,29 +506,11 @@ Router#(config-if)# clock rate 64000
 
 ```shell
 RT(config)#access-list 1 deny 192.168.1.0  0.0.0.255
-```
-
-```shell
 RT(config)#access-list 2 permit 192.168.7.0  0.0.0.255
-```
-
-```shell
 RT(config)#access-list 2 permit any
-```
-
-```shell
-RT(config)#int fa 0/0  		(192.168.1.0)
-```
-
-```shell
-RT(config)#int fa 1/0 		(10.0.0.0)
-```
-
-```shell
+RT(config)#int fa 0/0  (192.168.1.0)
+RT(config)#int fa 1/0 (10.0.0.0)
 RT(config-if)#ip access-group 2  out
-```
-
-```shell
 RT# show access-list
 ```
 
