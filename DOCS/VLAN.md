@@ -27,11 +27,7 @@ Switch(config-if)#exit
 Switch(config)#
 ```
 
-
-
 ---
-
-
 
 ## ROUTER
 

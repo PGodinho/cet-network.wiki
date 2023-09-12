@@ -184,14 +184,14 @@ Router#exit
 
 ### [Cofigurar VLANs](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html)
 
-```
+---
+
 Switch(config)#interface vlan [vlan name or number]
 Switch(config-if)#ip address [ip address] [subnet mask]
-```
 
 EG:
 
-```
+```bash
 Switch>enable
 Switch>configure terminal
 Switch(config)#interface vlan 1
@@ -396,14 +396,14 @@ Router(config-telephony)#auto assign 1 to 3
 Router(dhcp-telephony)#exit
 ```
 
-### Phone Config:
+### Phone Config
 
 ```shell
 ephone-dn 1
 number 1002
 ```
 
-### Switch config:
+### Switch config
 
 ```shell
 int range f0/1-3
@@ -412,13 +412,13 @@ switchport voice vlan 1
 
 ---
 
-# [TCP/IP](https://pt.wikipedia.org/wiki/Endere%C3%A7o_IP)
+## [TCP/IP](https://pt.wikipedia.org/wiki/Endere%C3%A7o_IP)
 
 ## [Transmission Control Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
 
 ## [Internet Protocol](https://en.wikipedia.org/wiki/Internet_Protocol)
 
-# [DHCP](https://pt.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
+## [DHCP](https://pt.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
 
 ## [Dynamic Host Configuration Protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
 
@@ -444,7 +444,7 @@ Router(config)#end
 Router>write
 ```
 
-# [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol)
+## [NTP](https://en.wikipedia.org/wiki/Network_Time_Protocol)
 
 **Network Time Protocol** ( **NTP** ) is a [networking protocol](https://en.wikipedia.org/wiki/Networking_protocol "Networking protocol") for [clock synchronization](https://en.wikipedia.org/wiki/Clock_synchronization "Clock synchronization") between computer systems.
 
@@ -490,21 +490,21 @@ Router#(config-if)# clock rate 64000
 
 ---
 
-# NAT
+## NAT
 
 ## [Network address translation](https://en.wikipedia.org/wiki/Network_address_translation)
 
-# ARP
+## ARP
 
 ## [Address Resolution Protocol](https://en.wikipedia.org/wiki/Address_Resolution_Protocol)
 
-# [FireWall - Router](https://www.cisco.com/c/en/us/td/docs/routers/access/1800/1801/software/configuration/guide/scg/firewall.html)
+## [FireWall - Router](https://www.cisco.com/c/en/us/td/docs/routers/access/1800/1801/software/configuration/guide/scg/firewall.html)
 
-**ACL Rules STD - Reverse Mask**
+**ACL Rules STD - Reverse Mask
 
-**0.0.0.0 for Host**
+**0.0.0.0 for Host
 
-**0.0.0.255 for NETWORK**
+**0.0.0.255 for NETWORK
 
 ---
 
@@ -520,7 +520,7 @@ RT# show access-list
 
 ---
 
-# [Frame Relay](https://content.cisco.com/chapter.sjs?uri=/searchable/chapter/content/en/us/td/docs/ios-xml/ios/wan_frly/configuration/15-s/wan-frly-15-s-book/wan-cfg-frm-rly.html.xml)
+## [Frame Relay](https://content.cisco.com/chapter.sjs?uri=/searchable/chapter/content/en/us/td/docs/ios-xml/ios/wan_frly/configuration/15-s/wan-frly-15-s-book/wan-cfg-frm-rly.html.xml)
 
 Ligaçãode dados de altavelocidade
 
