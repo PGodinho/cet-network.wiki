@@ -184,7 +184,7 @@ Router#exit
 
 ### [Cofigurar VLANs](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html)
 
-```shell
+```
 Switch>enable
 Switch>configure terminal
 Switch(config)#interface vlan 1
@@ -200,8 +200,9 @@ Switch(config-if)#exit
 Switch(config)#interface range f0/11-14
 Switch(config-if-range)#switchport mode access
 Switch(config-if-range)#switchport access vlan 20
-Switch(config-if)#switchport mode trunk allow vlan 10
-Switch(config-if)#switchport mode trunk allow vlan add 20
+Switch(config-if-range)#exit
+Switch(config-if)#switchport mode trunk
+Switch(config-if)#switchport trunk allowed vlan 20 [,30,40]
 ```
 
 ## [Configuring a LAN with DHCP and VLANs](https://www.cisco.com/en/US/docs/routers/access/800/850/software/configuration/guide/dhcpvlan.html)
