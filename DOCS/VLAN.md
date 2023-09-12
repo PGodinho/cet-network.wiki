@@ -4,22 +4,34 @@
 > Router/Switch(config)#vlan [VLAN number or name]
 ```
 
-Switch ports could be either **access** or **trunk**.
-
-## ACCESS port
-
-**is  assigned to a single VLAN** . These ports are configured for switch ports that connect to devices with a normal network card, for example a PC in a network.
-
-## TRUNK port
-
-is a port that can be **connected to another switch or router**. This port can carry traffic of multiple VLANs.
-
 ## SWITCH
 
 ```bash
 Switch(config)#vlan [VLAN number or name]
-Switch(config-vlan)#name myName
 ```
+
+Switch ports could be either **access** or **trunk**.
+
+### ACCESS port
+
+**is  assigned to a single VLAN** . These ports are configured for switch ports that connect to devices with a normal network card, for example a PC in a network.
+
+### TRUNK port
+
+is a port that can be **connected to another switch or router**. This port can carry traffic of multiple VLANs.
+
+```bash
+Switch(config)#interface GigabitEthernet 0/1
+Switch(config-if)#switchport mode trunk
+Switch(config-if)#exit
+Switch(config)#
+```
+
+
+
+---
+
+
 
 ## ROUTER
 

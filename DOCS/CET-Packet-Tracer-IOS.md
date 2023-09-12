@@ -270,10 +270,6 @@ Switch(config)#
 
 ### Configuring trunk port
 
-By default, all switch ports operate in access mode. In access mode, a switch port allows traffic of a single VLAN only. To allow traffic from multiple VLANs, we have to configure the port as the  **trunk port** .
-
-In our example, only the port that connects the switch and the router carries the traffic of multiple VLANs. To configure this port as a  **trunk port** , use the **'switchport mode trunk'** command in interface configuration mode.
-
 ```shell
 Switch(config)#interface GigabitEthernet 0/1
 Switch(config-if)#switchport mode trunk
