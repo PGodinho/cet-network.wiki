@@ -185,6 +185,13 @@ Router#exit
 ### [Cofigurar VLANs](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html)
 
 ```
+Switch(config)#interface vlan [vlan name or number]
+Switch(config-if)#ip address [ip address] [subnet mask]
+```
+
+EG:
+
+```
 Switch>enable
 Switch>configure terminal
 Switch(config)#interface vlan 1

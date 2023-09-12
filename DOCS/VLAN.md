@@ -18,6 +18,7 @@ is a port that can be **connected to another switch or router**. This port can c
 
 ```bash
 Switch(config)#vlan [VLAN number or name]
+Switch(config-vlan)#name myName
 ```
 
 ## ROUTER
