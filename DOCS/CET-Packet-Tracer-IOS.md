@@ -500,6 +500,25 @@ Router#(config-if)# clock rate 64000
 
 ## [FireWall - Router](https://www.cisco.com/c/en/us/td/docs/routers/access/1800/1801/software/configuration/guide/scg/firewall.html)
 
+ACL - Access Control List
+
+The ACLs are divided into two types
+
+* standard ACLs,
+  * are access control lists that define which traffic is allowed to travel and cross a network. They are used to filter traffic based on source and destination IP addresses.
+* extended ACLs.
+  * are more difficult to configure and require more processor time than the standard access lists, but they enable a much more granular level of control.
+
+A standard ACL can be either a numbered or named. 
+
+A numbered ACL has a range of **1-99** or **1300-1999** .
+
+When configuring a standard ACL, you will need to specify a range of IP addresses.
+
+The range can be either a host IP address or a network IP address.
+
+---
+
 **ACL Rules STD - Reverse Mask
 
 **0.0.0.0 for Host
