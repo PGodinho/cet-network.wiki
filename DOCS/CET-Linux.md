@@ -238,19 +238,17 @@ isc-dhcp-server
 
 ```bash
 /etc/default/isc-dhcp-server
+INTERFACES v4 = "eth0"
 ```
 
-INTERFACES v4 = "eth0"
 
+```bash
 /etc/dhcp/dhcpd.conf
-
 option domain-name "domain.com";
-
 option domain-name-servers XX.XX.XX.XX;
-
 default-lease-time 7200;
-
 authoritative;
+```
 
 ---
 
@@ -260,12 +258,15 @@ authoritative;
 
 #### [Make Permanent DNS Changes on resolv.conf in Linux](https://kifarunix.com/make-permanent-dns-changes-on-resolv-conf-in-linux/)
 
-install resolvconf
+`apt install resolvconf`
 
+```bash
 /etc/resolvconf/resolv.conf.d/base
+
 domain example.com
 nameserver 8.8.8.8
 nameserver 8.8.4.4
+```
 
 --
 

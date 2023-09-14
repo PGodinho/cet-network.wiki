@@ -186,8 +186,10 @@ Router#exit
 
 ---
 
+```shell
 Switch(config)#interface vlan [vlan name or number]
 Switch(config-if)#ip address [ip address] [subnet mask]
+```
 
 EG:
 
@@ -509,7 +511,7 @@ The ACLs are divided into two types
 * extended ACLs.
   * are more difficult to configure and require more processor time than the standard access lists, but they enable a much more granular level of control.
 
-A standard ACL can be either a numbered or named. 
+A standard ACL can be either a numbered or named.
 
 A numbered ACL has a range of **1-99** or **1300-1999** .
 
