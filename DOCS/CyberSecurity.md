@@ -2,7 +2,7 @@
 
 ## Modelo CIA (Confidencial, Integro e Dísponivel)
 
-![CIA]([image/CyberSecurity/cia.png](https://github.com/PGodinho/cet-network/blob/main/image/wiki-pics/cia.png))
+![CIA](https://github.com/PGodinho/cet-network/blob/main/image/wiki-pics/cia.png)
 
 * **Confidencialidade** : A informação só deve ser visível às pessoas certas.
 * **Integridade** : A informação só deve ser alterada pelas pessoas ou processos certos.
