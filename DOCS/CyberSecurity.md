@@ -2,7 +2,7 @@
 
 ## Modelo CIA (Confidencial, Integro e Dísponivel)
 
-![1695308857480](image/CyberSecurity/1695308857480.png)
+![1695388610294](image/CyberSecurity/1695388610294.png)
 
 * **Confidencialidade** : A informação só deve ser visível às pessoas certas.
 * **Integridade** : A informação só deve ser alterada pelas pessoas ou processos certos.
