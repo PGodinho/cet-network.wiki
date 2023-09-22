@@ -1,3 +1,5 @@
+<div style="page-break-after: always"></div>
+
 # [Cyber Segurança](https://www.microsoft.com/pt-pt/security/business/security-101/what-is-cybersecurity)
 
 ## Modelo CIA (Confidencial, Integro e Disponível)
@@ -7,6 +9,8 @@
 * **Confidencialidade** : A informação só deve ser visível às pessoas certas.
 * **Integridade** : A informação só deve ser alterada pelas pessoas ou processos certos.
 * **Disponibilidade** : A informação deve ser visível e acessível sempre que necessário.
+
+<div style="page-break-after: always"></div>  
 
 ## Mitigação de Ameaças
 
