@@ -20,4 +20,4 @@
 
 ### XLR Over CAT 5/6/7
 
-![XLR over CAT 5/6/7](https://github.com/PGodinho/cet-network/blob/main/image/Audio/XLR%20Over%20CAT%205-6-7.png?raw=true)
+![1695991055565](image/Audio/1695991055565.png)
