@@ -12,6 +12,6 @@
 
 #### [Network-Manager](https://networkmanager.dev/)
 
-#### NetworkD
+#### [NetworkD](https://wiki.debian.org/SystemdNetworkd)
 
 #### [Netplan.io](https://netplan.io/)
