@@ -4,13 +4,13 @@
 
 ## Modelo CIA (Confidencial, Integro e Disponível)
 
-![CIA](https://github.com/PGodinho/cet-network/blob/main/image/wiki-pics/cia.png)
+![CIA](https://github.com/PGodinho/cet-network/blob/main/image/wiki-pics/cia.png?raw=true)
 
 * **Confidencialidade** : A informação só deve ser visível às pessoas certas.
 * **Integridade** : A informação só deve ser alterada pelas pessoas ou processos certos.
 * **Disponibilidade** : A informação deve ser visível e acessível sempre que necessário.
 
-<div style="page-break-after: always"></div>  
+<div style="page-break-after: always"></div>
 
 ## Mitigação de Ameaças
 
