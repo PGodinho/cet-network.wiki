@@ -12,7 +12,7 @@
 
 #### XLR - Jack
 
-![1695987019955](image/Audio/1695987019955.png)
+![XLR - Jack](https://github.com/PGodinho/cet-network/blob/main/image/Audio/XLR-Jack-Balanced.png?raw=true)
 
 ## Unbalanced
 
