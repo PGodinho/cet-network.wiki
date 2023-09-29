@@ -4,10 +4,10 @@
 
 ### 568A & 568B
 
-![1695985793435](image/Cables/1695985793435.png)
+![568](https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/UTP-568.png?raw=true)
 
 ---
 
-![1695985908218](image/Cables/1695985908218.png)
+![1695985908218](https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/RJ-45-PinOUT.png?raw=true)
 
 ---
