@@ -4,8 +4,6 @@
 
 ### 568A & 568B
 
-#### 568
-
 <p align="center">
   <img src="https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/UTP-568.png?raw=true">
 </p>
