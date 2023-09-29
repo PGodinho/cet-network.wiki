@@ -18,6 +18,6 @@
 
 ![XLR - Jack](https://github.com/PGodinho/cet-network/blob/main/image/Audio/XLR-Jack-Unbalanced.png?raw=true)
 
-### [XLR over CAT 5/6/7 ](https://github.com/PGodinho/cet-network/blob/main/image/Audio/XLR-Jack-Balanced.png?raw=true)
+### XLR Over CAT 5/6/7
 
-![1695986468700](image/Audio/1695986468700.png)
+![XLR over CAT 5/6/7](https://github.com/PGodinho/cet-network/blob/main/image/Audio/XLR%20Over%20CAT%205-6-7.png?raw=true)
