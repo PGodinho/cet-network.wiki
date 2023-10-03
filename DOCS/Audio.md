@@ -18,6 +18,10 @@
 
 ![XLR - Jack](https://github.com/PGodinho/cet-network/blob/main/image/Audio/XLR-Jack-Unbalanced.png?raw=true)
 
+### Audio Card Standards
+
+![Audio Cards](https://github.com/PGodinho/cet-network/blob/main/image/Audio/audio_card.jpg?raw=true)
+
 ### XLR over CAT 5/6/7
 
 ![XLR over CAT 5/6/7](https://github.com/PGodinho/cet-network/blob/main/image/Audio/XLR-Over-CAT-5-6-7.png?raw=true)
