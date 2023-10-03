@@ -10,16 +10,16 @@
 
 ## RJ 45
 
-<p align="center">`
-  `<img width="460" height="300" src="https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/RJ-45-PinOUT.png?raw=true">
+<p align="center">
+  <img width="460" height="300" src="https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/RJ-45-PinOUT.png?raw=true">
 
 </p>
 
 ## RS232 Pin Out
 
-<p align="center">`
-  `<img width="460" height="300" src="https://github.com/PGodinho/cet-network/blob/main/image/RS232/RS232_PinOut.jpg?raw=true">
+<p align="center">
+  <img width="460" height="300" src="https://github.com/PGodinho/cet-network/blob/main/image/RS232/RS232_PinOut.jpg?raw=true">
 
 ### Serial Console Cable Pin Out
-<p align="center">`
-  `<img width="460" height="300" src="https://github.com/PGodinho/cet-network/blob/main/image/RS232/SerialConsoleCable.jpg?raw=true">
+<p align="center">
+  <img width="460" height="300" src="https://github.com/PGodinho/cet-network/blob/main/image/RS232/SerialConsoleCable.jpg?raw=true">
