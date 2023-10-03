@@ -8,7 +8,6 @@
   <img width="460" height="300" src="https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/RJ-45-PinOUT.png?raw=true">
 </p>
 
-
 ### 568A & 568B
 
 <p align="center">
