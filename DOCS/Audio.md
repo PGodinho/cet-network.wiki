@@ -20,7 +20,7 @@
 
 ### Audio Card Standards
 
-![Audio Cards](https://github.com/PGodinho/cet-network/blob/main/image/Audio/audio_card.jpg?raw=true)
+![Audio Card](https://github.com/PGodinho/cet-network/blob/main/image/Audio/audio_card.jpg?raw=true)
 
 ### XLR over CAT 5/6/7
 
