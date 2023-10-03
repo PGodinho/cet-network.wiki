@@ -14,6 +14,14 @@
   <img src="https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/UTP-568.png?raw=true">
 </p>
 
+<p align="center">
+  <img src="https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/RJ45_Straight_pinout.png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/PGodinho/cet-network/blob/main/image/Ethernet/RJ45_Crossover_pinout.png?raw=true">
+</p>
+
 ## RS232 Pin Out
 
 <p align="center">
