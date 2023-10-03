@@ -1,4 +1,4 @@
-# [DHCP](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
+# [DHCP - Dynamic Host Configuration Protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
 
 [ISC.ORG](https://www.isc.org/)
 
