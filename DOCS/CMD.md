@@ -15,7 +15,11 @@ use help ( /?, /help, -?, -help, get-command) if necessary.
 
 ---
 
-USEFUL COMMANDS ( POWERSHELL ):
+## USEFUL COMMANDS ( POWERSHELL ):
+
+page by: [koomalabra.henkka.info](https://koomalabra.henkka.info/)
+
+
 ( | out-gridview is optional )
 
 | command                                                                                                                             | description                                                                |
@@ -179,155 +183,6 @@ SUBNETTING (example in yellow):
 | number of hosts per subnet: | 256 | 128 | 64  | 32`` | 16  | 8   | 4   | 2   | 1   |
 | subnet mask:                | /24 | /25 | /26 | /27         | /28 | /29 | /30 | /31 | /32 |
 
-example of original network ID: 192.168.4.0 /24 ,with 4 subnets:| network ID:                                                                                                                                                | subnet mask: | host ID range: | number of usable hosts: | broadcast ID: |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- | ---------------- | ------------------------- | --------------- |
-| 192.168.4.0                                                                                                                                                | /26 | 192.168.4.1 - 192.168.4.62 | 62 | 192.168.4.63 |
-| 192.168.4.64                                                                                                                                               | /26 | 192.168.4.65 - 192.168.4.126 | 62 | 192.168.4.127 |
-| 192.168.4.128                                                                                                                                              | /26 | 192.168.4.129 - 192.168.4.190 | 62 | 192.168.4.191 |
-| 192.168.4.192                                                                                                                                              | /26 | 192.168.4.193 - 192.168.4.254 | 62 | 192.168.4.255 |
-| subnet mask: 255.255.255.192`<br/>`wildcard mask: 0.0.0.63`<br/>`binary subnet mask: 11111111.11111111.11111111.11000000`<br/>`IP / network class type: C`<br/>`CIDR notation: /26 |
-
-Subnet masks:| CIDR subnet mask:                                      | subnet mask: | binary subnet mask: |
-| -------------------------------------------------------- | -------------- | --------------------- |
-| /24                                                    | 255.255.255.0 | 11111111.11111111.11111111.00000000 |
-| /25                                                    | 255.255.255.128 | 11111111.11111111.11111111.10000000 |
-| /26                                                    | 255.255.255.192 | 11111111.11111111.11111111.11000000 |
-| /27                                                    | 255.255.255.224 | 11111111.11111111.11111111.11100000 |
-| /28                                                    | 255.255.255.240 | 11111111.11111111.11111111.11110000 |
-| /29                                                    | 255.255.255.248 | 11111111.11111111.11111111.11111000 |
-| /30                                                    | 255.255.255.252 | 11111111.11111111.11111111.11111100 |
-| /31                                                    | 255.255.255.254 | 11111111.11111111.11111111.11111110 |
-| /32                                                    | 255.255.255.255 | 11111111.11111111.11111111.11111111 |
-
-OSI-MODEL SHORT EXPLANATION:
-
-Level 7 - Application:
-
-Makes data usable to software
-
-Level 6 - Presentation:
-
-Encryption and compression
-
-Level 5 - Session:
-
-Sessions between computers
-
-Level 4 - Transport:
-
-Disassembling / Reasssembling data
-
-Level 3 - Network:
-
-Connection between networks
-
-Level 2 - Datalink:
-
-Connection on same network
-
-Level 1 - Physical:
-
-Physical wiring and connection
-
----
-
-SysAdmin PowerShell script #01:
-
-[system-info.ps1](https://henkka.info/demo.ict/win/system-info.ps1)
-
-> # This script displays information of host and checks network connection
->
-> # Author: https://henkka.info/domainmap
->
-> # Clear screen:
->
-> clear
->
-> # display host name:
->
-> Write-Host "-> 1/9 : Host name:"
-> whoami.exe
->
-> # Display system information:
->
-> Write-Host "-> 2 / 9 : System information 1:"
-> systeminfo.exe
->
-> # Display system information:
->
-> Write-Host "-> 3 / 9 : System information 2:"
-> get-ciminstance win32_computersystem
->
-> # Display drive information:
->
-> Write-Host "-> 4 / 9 Drive information 1:"
-> Get-Volume
->
-> # Display drive information:
->
-> Write-Host "-> 5 / 9 : Drive information 2:"
-> Get-Disk
->
-> # Display host netwok adapter summary:
->
-> Write-Host "-> 6 / 9 : Network adapter information:"
-> Get-NetAdapter
->
-> # Test local host network connectivity:
->
-> Write-Host "-> 7 / 9 : Test local host:"
-> ping 127.0.0.1
->
-> # Display host network information:
->
-> Write-Host "-> 8 / 9 : Host network information:"
-> ipconfig.exe /all
->
-> # Check network connection from host to Google server:
->
-> Write-Host "-> 9 / 9 : Test route to Google.fi:"
-> tracert.exe google.fi
->
-> # ENTER / EOF
-
-SysAdmin PowerShell script #02:
-
-[open-settings.ps1](https://henkka.info/demo.ict/win/open-settings.ps1)
-
-> # This script opens few settings GUI windows on windows host
->
-> # Author: https://henkka.info/domainmap
->
-> # Clear screen:
->
-> clear
->
-> # Open control panel:
->
-> control.exe
->
-> # Open task manager:
->
-> taskmgr.exe
->
-> # Display windows version:
->
-> winver.exe
->
-> # Open device manager:
->
-> devmgmt.msc
->
-> # Open disk manager:
->
-> diskmgmt.msc
->
-> # Open services gui:
->
-> services.msc
->
-> # ENTER / EOF
-
 Use this command in Powershell if you can not run scripts:
 
 Set-ExecutionPolicy Unrestricted
@@ -360,7 +215,6 @@ FIREFOX KEYBOARD SHORTCUTS (WINDOWS / LINUX):
 > - [CTRL] + [0]   (reset the zooming of the web page content)
 > - [CTRL] + [u]   (open the tab for the web page source code)
 
-page by: [koomalabra.henkka.info](https://koomalabra.henkka.info/)
 
 [-&gt; Linux cheat sheet](https://henkka.info/demo.ict/linux)
 [-&gt; Networking cheat sheet](https://henkka.info/demo.ict/osi)
