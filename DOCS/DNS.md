@@ -1,4 +1,4 @@
-# [DNS](https://en.wikipedia.org/wiki/Domain_Name_System)
+# [DNS - Domain Name System](https://en.wikipedia.org/wiki/Domain_Name_System)
 
 # [BIND9](https://www.isc.org/bind/)
 
