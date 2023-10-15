@@ -8,7 +8,63 @@ ipconfig /all /release /renew
 arp -a
 ```
 
-WINDOWS SYSADMIN COMMANDS ( EXPLORER / CMD / POWERSHELL )
+## Change IP Address in Windows via Command Prompt
+
+```
+netsh interface show interface
+```
+
+### To set/change an address:
+
+```
+netsh interface ip set address "Ethernet" static 10.0.0.100 255.255.0.0 10.0.0.1 1
+```
+
+Where "Ethernet" is the name of the interface, 
+
+10.0.0.100 is the IP address, 
+
+255.255.0.0 is the subnet mask, 
+
+and 
+
+10.0.0.1 is the default gateway.
+
+### To see a list of NICs with their configured network settings
+
+```
+netsh interface ip show config
+```
+
+### To set a static IP
+
+```
+netsh interface ip set address "ifname in quotes" static ipaddr subnetmask gateway metric
+```
+
+Ex:
+
+if you need to set the IP address on Local Area Connection 3 to 10.0.0.100 (with a /16 subnet mask and a 10.0.0.1 default gateway:
+
+```
+netsh interface ip set address "Local Area Connection 3" static 10.0.0.100 255.255.0.0 10.0.0.1 1
+```
+
+If you are setting a static IP for the first time, you will also need to configure a DNS server:
+
+```
+netsh interface ipv4 add dnsserver "Local Area Connection 3" address=8.8.8.8 index=1
+```
+
+To change the connection back to DHCP
+
+```
+netsh interface ip set address "Local Area Connection 3" dhcp
+```
+
+---
+
+## WINDOWS SYSADMIN COMMANDS ( EXPLORER / CMD / POWERSHELL )
 
 **please use these tools with caution, data loss can happen.**
 use help ( /?, /help, -?, -help, get-command) if necessary.
@@ -19,8 +75,7 @@ use help ( /?, /help, -?, -help, get-command) if necessary.
 
 page by: [koomalabra.henkka.info](https://koomalabra.henkka.info/)
 
-
-( | out-gridview is optional )
+( | out-gridview *is optional* )
 
 | command                                                                                                                             | description                                                                |
 | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
@@ -52,7 +107,7 @@ page by: [koomalabra.henkka.info](https://koomalabra.henkka.info/)
 
 ---
 
-DESKTOP / WORKSTATION / ( SERVER ) ( GUI SETTINGS ):
+## DESKTOP / WORKSTATION / ( SERVER ) ( GUI SETTINGS ):
 ( use windows search / run / powershell to input and start .msc applications )
 
 | msc file                   | console                | description                                                                                                                                                                                                             |
@@ -91,7 +146,7 @@ SERVER ( GUI SETTINGS ):
 
 ---
 
-NETWORK COMMANDS ( CMD / POWERSHELL ):
+## NETWORK COMMANDS ( CMD / POWERSHELL ):
 
 | type          | description                          |
 | ------------- | ------------------------------------ |
@@ -178,10 +233,10 @@ shell:appsfolder
 
 SUBNETTING (example in yellow):
 
-| number of subnets:`` | 1   | 2   | 4   | 8           | 16  | 32  | 64  | 128 | 256 |
-| --------------------------- | --- | --- | --- | ----------- | --- | --- | --- | --- | --- |
+| number of subnets:``        | 1   | 2   | 4   | 8    | 16  | 32  | 64  | 128 | 256 |
+| --------------------------- | --- | --- | --- | ---- | --- | --- | --- | --- | --- |
 | number of hosts per subnet: | 256 | 128 | 64  | 32`` | 16  | 8   | 4   | 2   | 1   |
-| subnet mask:                | /24 | /25 | /26 | /27         | /28 | /29 | /30 | /31 | /32 |
+| subnet mask:                | /24 | /25 | /26 | /27  | /28 | /29 | /30 | /31 | /32 |
 
 Use this command in Powershell if you can not run scripts:
 
@@ -214,7 +269,6 @@ FIREFOX KEYBOARD SHORTCUTS (WINDOWS / LINUX):
 > - [CTRL] + [-]   (Zoom out the content of the web page)
 > - [CTRL] + [0]   (reset the zooming of the web page content)
 > - [CTRL] + [u]   (open the tab for the web page source code)
-
 
 [-&gt; Linux cheat sheet](https://henkka.info/demo.ict/linux)
 [-&gt; Networking cheat sheet](https://henkka.info/demo.ict/osi)
