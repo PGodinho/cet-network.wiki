@@ -80,9 +80,15 @@ Router(config)#enable secret Passw0rd.
 Router(config)#exit
 ```
 
-> **#enable password** - it will enables a password that based on a **clear text, **unlike**,**
+> **#enable password** - it will enables a password that based on a **clear text.** 
+>
+> These passwords were stored as clear-text in the configuration, and could be read by anyone calling  **show running-config** .
+>
+> Cisco then implemented **service password-encryption** to store these passwords as a different combination of characters using an algorithm. These are the passwords of type "7". This was still insecure: Googling "cisco password decryption" will yield websites that will decrypt type 7 passwords.
 
 > **# enable secret -** it will enables a password and **password encryption** that based on the **md5** hashing algorithm. This is is a most recommended command to supply while enabling a password to any cisco network devices.
+>
+> Finally, Cisco came up with **enable secret** which hashes the passwords with an MD5 algorithm. The only way to find the original passwords would be through the use of a rainbow table, and even that is unlikely as more than two character strings may return the same MD5 hash.
 
 #### Consola
 
