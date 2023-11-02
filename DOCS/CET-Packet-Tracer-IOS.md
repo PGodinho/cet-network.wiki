@@ -80,6 +80,10 @@ Router(config)#enable secret Passw0rd.
 Router(config)#exit
 ```
 
+> **#enable password** - it will enables a password that based on a **clear text, **unlike**,**
+
+> **# enable secret -** it will enables a password and **password encryption** that based on the **md5** hashing algorithm. This is is a most recommended command to supply while enabling a password to any cisco network devices.
+
 #### Consola
 
 ```shell
